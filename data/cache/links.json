@@ -1,0 +1,207 @@
+{
+ "https://alpaca.markets/": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:59:08.402Z",
+  "note": ""
+ },
+ "https://arxiv.org/archive/q-fin": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:59:39.870Z",
+  "note": ""
+ },
+ "https://dachxiu.chicagobooth.edu/": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:59:27.076Z",
+  "note": ""
+ },
+ "https://data.binance.vision/": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:59:12.320Z",
+  "note": ""
+ },
+ "https://data.bis.org/": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:58:47.645Z",
+  "note": ""
+ },
+ "https://data.nasdaq.com/": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:59:10.743Z",
+  "note": ""
+ },
+ "https://databento.com/": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:59:15.442Z",
+  "note": ""
+ },
+ "https://fred.stlouisfed.org/": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:58:41.281Z",
+  "note": ""
+ },
+ "https://github.com/microsoft/qlib": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:59:29.328Z",
+  "note": ""
+ },
+ "https://github.com/paperswithbacktest/awesome-systematic-trading": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:59:48.263Z",
+  "note": ""
+ },
+ "https://github.com/wilsonfreitas/awesome-quant": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:59:46.233Z",
+  "note": ""
+ },
+ "https://global-q.org/": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:58:35.633Z",
+  "note": ""
+ },
+ "https://huggingface.co/datasets/OpenSourceAP/CrossSection": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:58:30.073Z",
+  "note": ""
+ },
+ "https://jkpfactors.com/": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:58:32.336Z",
+  "note": ""
+ },
+ "https://lobsterdata.com/": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:59:18.072Z",
+  "note": ""
+ },
+ "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:58:22.748Z",
+  "note": ""
+ },
+ "https://numer.ai/": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:59:38.106Z",
+  "note": ""
+ },
+ "https://optionmetrics.com/": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:59:24.486Z",
+  "note": ""
+ },
+ "https://quantpedia.com/": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:59:44.190Z",
+  "note": ""
+ },
+ "https://shillerdata.com/": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:58:39.559Z",
+  "note": ""
+ },
+ "https://sites.google.com/view/agoyal145": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:58:37.612Z",
+  "note": ""
+ },
+ "https://stooq.com/db/h/": {
+  "status": 403,
+  "checked_at": "2026-12-14T11:59:02.492Z",
+  "note": ""
+ },
+ "https://tardis.dev/": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:59:13.905Z",
+  "note": ""
+ },
+ "https://wholesale.banking.societegenerale.com/en/prime-services-indices/": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:58:59.610Z",
+  "note": ""
+ },
+ "https://wrds-www.wharton.upenn.edu/": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:59:20.705Z",
+  "note": ""
+ },
+ "https://www.alphavantage.co/": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:59:04.439Z",
+  "note": ""
+ },
+ "https://www.aqr.com/Insights/Datasets": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:58:25.368Z",
+  "note": ""
+ },
+ "https://www.cboe.com/tradable_products/vix/vix_historical_data/": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:58:52.889Z",
+  "note": ""
+ },
+ "https://www.cboe.com/us/indices/benchmark_indices/": {
+  "status": 200,
+  "checked_at": "2026-12-14T12:04:01.800Z",
+  "note": ""
+ },
+ "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:58:49.188Z",
+  "note": ""
+ },
+ "https://www.crsp.org/": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:59:22.766Z",
+  "note": ""
+ },
+ "https://www.federalreserve.gov/data/nominal-yield-curve.htm": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:58:43.047Z",
+  "note": ""
+ },
+ "https://www.kaggle.com/competitions/jane-street-market-prediction": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:59:34.549Z",
+  "note": ""
+ },
+ "https://www.kaggle.com/competitions/jane-street-real-time-market-data-forecasting": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:59:36.261Z",
+  "note": ""
+ },
+ "https://www.kaggle.com/competitions/optiver-realized-volatility-prediction": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:59:31.089Z",
+  "note": ""
+ },
+ "https://www.kaggle.com/competitions/optiver-trading-at-the-close": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:59:32.806Z",
+  "note": ""
+ },
+ "https://www.openassetpricing.com/": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:58:28.076Z",
+  "note": ""
+ },
+ "https://www.quantconnect.com/tutorials/strategy-library": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:59:51.229Z",
+  "note": ""
+ },
+ "https://www.sec.gov/search-filings": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:58:50.747Z",
+  "note": ""
+ },
+ "https://www.ssrn.com/": {
+  "status": 403,
+  "checked_at": "2026-12-14T11:59:41.409Z",
+  "note": ""
+ },
+ "https://www.tiingo.com/": {
+  "status": 200,
+  "checked_at": "2026-12-14T11:59:06.661Z",
+  "note": ""
+ }
+}
