@@ -1,0 +1,17 @@
+{
+  "name": "quant-algo-catalog",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Catalog of publicly documented quantitative trading algorithms, with verified citations and open implementations",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "collect": "node scripts/collect.ts",
+    "verify": "node scripts/verify-citations.ts",
+    "build": "node scripts/build.ts",
+    "check": "node scripts/check.ts"
+  }
+}
