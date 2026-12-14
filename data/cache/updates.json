@@ -1,0 +1,34 @@
+{
+ "checked_at": "2026-12-14T13:48:38.085Z",
+ "dois_requested": 794,
+ "dois_returned": 794,
+ "notices": {
+  "10.1002/for.2543": [
+   {
+    "type": "correction",
+    "label": "Correction",
+    "notice_doi": "10.1002/for.2692",
+    "date": "2020-6-1",
+    "source": "publisher"
+   }
+  ],
+  "10.1080/14697688.2015.1099717": [
+   {
+    "type": "correction",
+    "label": "Correction",
+    "notice_doi": "10.1080/14697688.2016.1175768",
+    "date": "2016-4-13",
+    "source": "publisher"
+   }
+  ],
+  "10.2469/faj.v74.n4.3": [
+   {
+    "type": "correction",
+    "label": "Correction",
+    "notice_doi": "10.1080/0015198x.2019.1569444",
+    "date": "2019-1-11",
+    "source": "publisher"
+   }
+  ]
+ }
+}
