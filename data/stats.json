@@ -1,0 +1,49 @@
+{
+  "generated_at": "2026-12-14T14:12:01.177Z",
+  "algorithms": {
+    "total": 892,
+    "citation_confirmed": 863,
+    "by_status": {
+      "not-checked": 29,
+      "verified": 855,
+      "verified-year-differs": 2,
+      "working-paper": 6
+    },
+    "by_category": {
+      "trend": 36,
+      "reversal": 30,
+      "equity-factor": 73,
+      "event": 47,
+      "macro": 50,
+      "volatility": 45,
+      "pricing": 77,
+      "portfolio": 61,
+      "risk": 55,
+      "execution": 46,
+      "microstructure": 75,
+      "credit-rates": 34,
+      "commodity": 23,
+      "crypto": 27,
+      "ml": 51,
+      "text-llm": 74,
+      "validation": 65,
+      "technical": 23
+    }
+  },
+  "engine_modules": {
+    "total": 900,
+    "sources": 9
+  },
+  "repos": {
+    "total": 557,
+    "established": 484,
+    "young": 73
+  },
+  "data_sources": {
+    "total": 41
+  },
+  "arxiv_papers": {
+    "total": 2321,
+    "year": 2026
+  }
+}

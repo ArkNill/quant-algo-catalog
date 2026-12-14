@@ -1,0 +1,41 @@
+{"id":"french-library","group":"factor-returns","name":"Kenneth R. French Data Library","access":"free","url":"https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html","summary_ko":"3·5팩터, 모멘텀, 규모·가치·수익성·투자 정렬 포트폴리오의 일·월간 수익률.","link_status":200}
+{"id":"aqr-datasets","group":"factor-returns","name":"AQR Data Sets","access":"free","url":"https://www.aqr.com/Insights/Datasets","summary_ko":"저베타·퀄리티·가치·모멘텀·추세추종 팩터의 장기 수익률.","link_status":200}
+{"id":"open-asset-pricing","group":"factor-returns","name":"Open Source Asset Pricing","access":"free","url":"https://www.openassetpricing.com/","summary_ko":"주식 예측 변수 212개의 포트폴리오 수익률과 재현 코드. 종목 단위 일부 신호는 기관 구독 자료가 필요하다.","link_status":200}
+{"id":"osap-huggingface","group":"factor-returns","name":"Open Source Asset Pricing (Hugging Face)","access":"free","url":"https://huggingface.co/datasets/OpenSourceAP/CrossSection","summary_ko":"위 자료의 배포본. 2026년 10월 릴리스부터 이 위치로 제공된다.","link_status":200}
+{"id":"jkp-factors","group":"factor-returns","name":"JKP Global Factor Data","access":"free","url":"https://jkpfactors.com/","summary_ko":"93개국 153개 팩터의 포트폴리오 수익률.","link_status":200}
+{"id":"global-q","group":"factor-returns","name":"global-q.org","access":"free","url":"https://global-q.org/","summary_ko":"q 팩터와 시험 자산 수익률.","link_status":200}
+{"id":"goyal-predictors","group":"macro","name":"Welch-Goyal predictor data","access":"free","url":"https://sites.google.com/view/agoyal145","summary_ko":"주식 프리미엄 예측 변수의 갱신 자료.","link_status":200}
+{"id":"shiller-data","group":"macro","name":"Robert Shiller online data","access":"free","url":"https://shillerdata.com/","summary_ko":"장기 주가·배당·이익과 경기조정 주가수익비율.","link_status":200}
+{"id":"fred","group":"macro","name":"FRED","access":"free-signup","url":"https://fred.stlouisfed.org/","summary_ko":"거시·금리·신용 스프레드 시계열. 프로그램 접근에는 무료 키가 필요하다.","link_status":200}
+{"id":"fed-yield-curve","group":"macro","name":"Federal Reserve nominal yield curve","access":"free","url":"https://www.federalreserve.gov/data/nominal-yield-curve.htm","summary_ko":"매일의 국채 금리 곡선 추정치.","link_status":200}
+{"id":"bis-data","group":"macro","name":"BIS Data Portal","access":"free","url":"https://data.bis.org/","summary_ko":"실효 환율·파생상품·국제 은행 통계.","link_status":200}
+{"id":"cftc-cot","group":"positioning","name":"CFTC Commitments of Traders","access":"free","url":"https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm","summary_ko":"선물 시장 참여자 유형별 포지션. 헤징 압력 신호의 원자료.","link_status":200}
+{"id":"sec-edgar","group":"filings","name":"SEC EDGAR","access":"free","url":"https://www.sec.gov/search-filings","summary_ko":"미국 상장사 공시, 재무제표, 내부자 거래 보고, 기관 보유 보고.","link_status":200}
+{"id":"cboe-vix-data","group":"volatility","name":"Cboe VIX historical data","access":"free","url":"https://www.cboe.com/tradable_products/vix/vix_historical_data/","summary_ko":"변동성 지수의 일간 이력.","link_status":200}
+{"id":"cboe-indices","group":"volatility","name":"Cboe benchmark indices","access":"free","url":"https://www.cboe.com/us/indices/benchmark_indices/","summary_ko":"옵션 매도·커버드콜 전략 지수를 포함한 지수 목록.","link_status":200}
+{"id":"sg-indices","group":"benchmarks","name":"SG Prime Services indices","access":"free","url":"https://wholesale.banking.societegenerale.com/en/prime-services-indices/","summary_ko":"추세추종·선물 운용 펀드 지수.","link_status":200}
+{"id":"stooq","group":"prices","name":"Stooq historical data","access":"free","url":"https://stooq.com/db/h/","summary_ko":"주식·지수·선물·외환의 일간과 분 단위 가격 묶음.","link_status":403}
+{"id":"alpha-vantage","group":"prices","name":"Alpha Vantage","access":"freemium","url":"https://www.alphavantage.co/","summary_ko":"주식·외환·암호화폐 가격과 기술적 지표 API.","link_status":200}
+{"id":"tiingo","group":"prices","name":"Tiingo","access":"freemium","url":"https://www.tiingo.com/","summary_ko":"주식 일간 가격과 뉴스 API.","link_status":200}
+{"id":"alpaca","group":"prices","name":"Alpaca Markets","access":"freemium","url":"https://alpaca.markets/","summary_ko":"미국 주식·옵션·암호화폐 시세와 주문 API.","link_status":200}
+{"id":"nasdaq-data-link","group":"prices","name":"Nasdaq Data Link","access":"freemium","url":"https://data.nasdaq.com/","summary_ko":"가격·기초 자료·대체 데이터 판매 창구. 일부 자료는 무료다.","link_status":200}
+{"id":"binance-public-data","group":"crypto","name":"Binance public data","access":"free","url":"https://data.binance.vision/","summary_ko":"현물·선물의 체결, 캔들, 호가 스냅샷 묶음.","link_status":200}
+{"id":"tardis","group":"crypto","name":"Tardis.dev","access":"paid","url":"https://tardis.dev/","summary_ko":"암호화폐 거래소의 틱 단위 호가창 이력.","link_status":200}
+{"id":"databento","group":"tick","name":"Databento","access":"paid","url":"https://databento.com/","summary_ko":"미국 주식·선물·옵션의 틱과 호가창. 사용량 과금이다.","link_status":200}
+{"id":"lobster","group":"tick","name":"LOBSTER","access":"paid","url":"https://lobsterdata.com/","summary_ko":"나스닥 종목의 호가창 재구성 자료. 학술 요금제가 있다.","link_status":200}
+{"id":"wrds","group":"institutional","name":"WRDS","access":"institutional","url":"https://wrds-www.wharton.upenn.edu/","summary_ko":"주가·재무·옵션·체결 자료를 묶어 제공하는 기관 구독 창구.","link_status":200}
+{"id":"crsp","group":"institutional","name":"CRSP","access":"paid","url":"https://www.crsp.org/","summary_ko":"상장폐지 종목을 포함한 미국 주식 수익률 표준 자료.","link_status":200}
+{"id":"optionmetrics","group":"institutional","name":"OptionMetrics","access":"paid","url":"https://optionmetrics.com/","summary_ko":"옵션 가격과 내재 변동성 곡면 이력.","link_status":200}
+{"id":"xiu-data","group":"ml","name":"Dacheng Xiu research data","access":"free","url":"https://dachxiu.chicagobooth.edu/","summary_ko":"기계학습 수익률 예측 논문에 쓰인 종목 특성 자료.","link_status":200}
+{"id":"qlib-data","group":"ml","name":"Qlib data","access":"free","url":"https://github.com/microsoft/qlib","summary_ko":"플랫폼에 딸린 일간 가격 자료와 수집 스크립트.","link_status":200}
+{"id":"kaggle-optiver-volatility","group":"competitions","name":"Kaggle: Optiver Realized Volatility Prediction","access":"free-signup","url":"https://www.kaggle.com/competitions/optiver-realized-volatility-prediction","summary_ko":"호가창과 체결 자료로 단기 실현 변동성을 예측하는 대회 자료.","link_status":200}
+{"id":"kaggle-optiver-close","group":"competitions","name":"Kaggle: Optiver Trading at the Close","access":"free-signup","url":"https://www.kaggle.com/competitions/optiver-trading-at-the-close","summary_ko":"종가 경매 구간의 가격 움직임을 예측하는 대회 자료.","link_status":200}
+{"id":"kaggle-jane-street-2020","group":"competitions","name":"Kaggle: Jane Street Market Prediction","access":"free-signup","url":"https://www.kaggle.com/competitions/jane-street-market-prediction","summary_ko":"익명화한 특성으로 거래 여부를 정하는 대회 자료.","link_status":200}
+{"id":"kaggle-jane-street-2024","group":"competitions","name":"Kaggle: Jane Street Real-Time Market Data Forecasting","access":"free-signup","url":"https://www.kaggle.com/competitions/jane-street-real-time-market-data-forecasting","summary_ko":"익명화한 실시간 시장 자료 예측 대회 자료.","link_status":200}
+{"id":"numerai","group":"competitions","name":"Numerai","access":"free-signup","url":"https://numer.ai/","summary_ko":"익명화한 주식 특성으로 예측을 제출하는 상시 대회.","link_status":200}
+{"id":"arxiv-qfin","group":"literature","name":"arXiv q-fin","access":"free","url":"https://arxiv.org/archive/q-fin","summary_ko":"계량 금융 분야 사전 공개 논문.","link_status":200}
+{"id":"ssrn","group":"literature","name":"SSRN","access":"free","url":"https://www.ssrn.com/","summary_ko":"금융·회계 분야 작업 논문 저장소.","link_status":403}
+{"id":"quantpedia","group":"catalogs","name":"Quantpedia","access":"freemium","url":"https://quantpedia.com/","summary_ko":"학술 논문 기반 전략 데이터베이스. 대부분 유료다.","link_status":200}
+{"id":"awesome-quant","group":"catalogs","name":"awesome-quant","access":"free","url":"https://github.com/wilsonfreitas/awesome-quant","summary_ko":"언어별 퀀트 라이브러리 목록.","link_status":200}
+{"id":"awesome-systematic-trading","group":"catalogs","name":"awesome-systematic-trading","access":"free","url":"https://github.com/paperswithbacktest/awesome-systematic-trading","summary_ko":"체계적 매매 관련 라이브러리·전략·자료 목록.","link_status":200}
+{"id":"qc-strategy-library","group":"catalogs","name":"QuantConnect Strategy Library","access":"free","url":"https://www.quantconnect.com/tutorials/strategy-library","summary_ko":"논문 기반 전략을 구현 코드와 함께 설명한 목록.","link_status":200}
