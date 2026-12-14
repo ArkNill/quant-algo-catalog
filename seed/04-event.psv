@@ -1,0 +1,49 @@
+# Event-driven strategies and information diffusion
+# id | category | asset | name | year | authors | title | summary (ko) [| ref]
+earnings-price-response | event | equity | Earnings and price response | 1968 | Ball; Brown | An empirical evaluation of accounting income numbers | 이익 발표와 주가 반응의 관계를 처음 계량한 연구.
+sue-drift | event | equity | Standardized unexpected earnings drift | 1984 | Foster; Olsen; Shevlin | Earnings releases, anomalies, and the behavior of security returns | 표준화한 이익 서프라이즈 순으로 발표 뒤 수익률이 갈린다.
+pead | event | equity | Post-earnings-announcement drift | 1989 | Bernard; Thomas | Post-earnings-announcement drift: Delayed price response or risk premium? | 이익 서프라이즈 방향으로 발표 뒤 수십 일간 이어지는 표류에 건다.
+pead-analyst-forecast | event | equity | Drift with analyst-based surprises | 2006 | Livnat; Mendenhall | Comparing the post-earnings announcement drift for surprises calculated from analyst and time series forecasts | 애널리스트 추정치 기준 서프라이즈의 표류가 더 크다.
+revenue-surprise | event | equity | Revenue surprise | 2006 | Jegadeesh; Livnat | Revenue surprises and stock returns | 매출 서프라이즈가 이익 서프라이즈와 별개로 수익률을 예측한다.
+earnings-announcement-premium | event | equity | Earnings announcement risk premium | 2016 | Savor; Wilson | Earnings announcements and systematic risk | 이익 발표 예정 종목의 초과수익을 시장 전체 이익 정보에 노출되는 위험의 대가로 설명한다.
+earnings-seasonality | event | equity | Earnings seasonality | 2017 | Chang; Hartzmark; Solomon; Soltes | Being surprised by the unsurprising: Earnings seasonality and stock returns | 계절적으로 이익이 큰 분기의 발표를 앞두고 산다.
+dividend-month | event | equity | Dividend month premium | 2013 | Hartzmark; Solomon | The dividend month premium | 배당이 예상되는 달에 해당 종목을 보유한다.
+merger-arbitrage | event | equity | Merger arbitrage | 2001 | Mitchell; Pulvino | Characteristics of risk and return in risk arbitrage | 인수 발표 뒤 피인수 기업을 사고 인수 기업을 팔아 스프레드를 번다.
+index-inclusion | event | equity | Index inclusion effect | 1986 | Shleifer | Do demand curves for stocks slope down? | 지수 편입 종목의 가격 상승으로 수요 곡선의 기울기를 본다.
+index-inclusion-pressure | event | equity | Index inclusion price pressure | 1986 | Harris; Gurel | Price and volume effects associated with changes in the S&P 500 list: New evidence for the existence of price pressures | 지수 편입 직후의 가격 압력과 되돌림.
+russell-reconstitution | event | equity | Russell reconstitution | 2003 | Madhavan | The Russell reconstitution effect | 러셀 지수 정기 변경 전후의 예측 가능한 수급을 거래한다.
+insider-trades | event | equity | Insider trading signal | 2001 | Lakonishok; Lee | Are insider trades informative? | 내부자 순매수가 많은 종목이 이후 초과수익을 낸다.
+insider-opportunistic | event | equity | Opportunistic insider trades | 2012 | Cohen; Malloy; Pomorski | Decoding inside information | 정기적 거래를 걸러 낸 기회적 내부자 거래만 신호로 쓴다.
+buyback-drift | event | equity | Share repurchase drift | 1995 | Ikenberry; Lakonishok; Vermaelen | Market underreaction to open market share repurchases | 자사주 매입 발표 기업의 장기 초과수익.
+new-issues | event | equity | New issues underperformance | 1995 | Loughran; Ritter | The new issues puzzle | 신규 상장·유상증자 기업의 장기 저성과.
+spinoff | event | equity | Spin-off effect | 1993 | Cusatis; Miles; Woolridge | Restructuring through spinoffs: The stock market evidence | 분할 신설 기업과 모회사의 분할 뒤 초과수익.
+lockup-expiration | event | equity | IPO lockup expiration | 2001 | Field; Hanka | The expiration of IPO share lockups | 보호예수 만료 전후의 예측 가능한 하락.
+stock-split-drift | event | equity | Stock split drift | 1996 | Ikenberry; Rankine; Stice | What do stock splits really signal? | 주식 분할 발표 뒤의 초과수익.
+analyst-recommendation | event | equity | Analyst recommendation drift | 1996 | Womack | Do brokerage analysts' recommendations have investment value? | 투자의견 변경 뒤 이어지는 주가 표류.
+analyst-consensus | event | equity | Consensus recommendation strategy | 2001 | Barber; Lehavy; McNichols; Trueman | Can investors profit from the prophets? Security analyst recommendations and stock returns | 컨센서스 추천 상위를 사고 하위를 파는 전략과 그 거래비용.
+customer-momentum | event | equity | Customer momentum | 2008 | Cohen; Frazzini | Economic links and predictable returns | 주요 고객사 주가가 오르면 공급사를 뒤따라 산다.
+technology-links | event | equity | Technology momentum | 2019 | Lee; Sun; Wang; Zhang | Technological links and predictable returns | 특허 기술이 가까운 기업들의 수익률로 다음 달을 예측한다.
+shared-analyst-coverage | event | equity | Shared analyst coverage momentum | 2020 | Ali; Hirshleifer | Shared analyst coverage: Unifying momentum spillover effects | 같은 애널리스트가 담당하는 종목들 사이의 수익률 전이.
+industry-lead-lag | event | equity | Industry lead-lag | 2007 | Hou | Industry information diffusion and the lead-lag effect in stock returns | 업종 안에서 대형주 수익률이 소형주를 선행한다.
+attention-buying | event | equity | Attention-driven buying | 2008 | Barber; Odean | All that glitters: The effect of attention and news on the buying behavior of individual and institutional investors | 주목을 끈 종목에 개인 매수가 몰린다.
+search-attention | event | equity | Search volume attention | 2011 | Da; Engelberg; Gao | In search of attention | 검색량 급증 종목의 단기 상승과 이후 반전.
+macro-announcement-premium | event | equity | Macro announcement premium | 2013 | Savor; Wilson | How much do investors care about macroeconomic risk? Evidence from scheduled economic announcements | 주요 거시 지표 발표일에 시장 초과수익이 몰린다.
+ipo-long-run | event | equity | IPO long-run underperformance | 1991 | Ritter | The long-run performance of initial public offerings | 신규 상장 종목이 상장 뒤 3년간 시장보다 저조하다.
+dividend-initiation | event | equity | Dividend initiation and omission drift | 1995 | Michaely; Thaler; Womack | Price reactions to dividend initiations and omissions: Overreaction or drift? | 배당 개시와 중단 발표 뒤 같은 방향의 표류가 이어진다.
+index-reweighting-demand | event | equity | Index reweighting demand shock | 2005 | Greenwood | Short- and long-term demand curves for stocks: Theory and evidence on the dynamics of arbitrage | 지수 비중 조정으로 생긴 수요 충격과 그 뒤의 되돌림.
+index-discontinuity | event | equity | Index membership discontinuity | 2015 | Chang; Hong; Liskovich | Regression discontinuity and the price effects of stock market indexing | 지수 경계 근처 종목을 비교해 편입의 가격 효과를 잰다.
+index-premium | event | equity | Index premium | 2011 | Petajisto | The index premium and its hidden cost for index funds | 지수 변경 때 지수 펀드가 치르는 숨은 비용을 계산한다.
+etf-arbitrage-volatility | event | equity | ETF arbitrage and volatility | 2018 | Ben-David; Franzoni; Moussawi | Do ETFs increase volatility? | ETF 차익거래가 편입 종목의 변동성을 높임을 보인다.
+merger-limited-arbitrage | event | equity | Limited arbitrage in mergers | 2002 | Baker; Savasoglu | Limited arbitrage in mergers and acquisitions | 합병 차익 수익이 성사 위험과 차익거래자의 자본 제약에 따라 커진다.
+merger-spread-shrinking | event | equity | Shrinking merger arbitrage spread | 2010 | Jetley; Ji | The shrinking merger arbitrage spread: Reasons and implications | 합병 차익 스프레드가 2002년 이후 크게 줄었음을 보인다.
+complicated-firms | event | equity | Complicated firms | 2012 | Cohen; Lou | Complicated firms | 단일 사업 기업의 수익률로 복합 기업의 다음 달 수익률을 예측한다.
+supplier-customer-industries | event | equity | Supplier and customer industry momentum | 2010 | Menzly; Ozbas | Market segmentation and cross-predictability of returns | 공급·수요 관계에 있는 업종의 수익률이 서로를 예측한다.
+friday-announcements | event | equity | Friday earnings announcements | 2009 | DellaVigna; Pollet | Investor inattention and Friday earnings announcements | 금요일 이익 발표는 즉시 반응이 약하고 이후 표류가 크다.
+distraction | event | equity | Investor distraction | 2009 | Hirshleifer; Lim; Teoh | Driven to distraction: Extraneous events and underreaction to earnings news | 같은 날 발표가 많을수록 이익 뉴스에 대한 반응이 약하고 표류가 크다.
+anomalies-and-news | event | equity | Anomalies on news days | 2018 | Engelberg; McLean; Pontiff | Anomalies and news | 이상현상 수익이 이익 발표일과 뉴스가 있는 날에 몰려 있다.
+retail-order-flow | event | equity | Retail order imbalance | 2021 | Boehmer; Jones; Zhang; Zhang | Tracking retail investor activity | 개인 주문을 식별해 만든 순매수 지표가 다음 주 수익률을 예측한다.
+robinhood-herding | event | equity | Attention-induced retail herding | 2022 | Barber; Huang; Odean; Schwarz | Attention-induced trading and returns: Evidence from Robinhood users | 개인 매수가 몰린 종목이 이후 큰 음의 수익률을 낸다.
+hedge-fund-holdings | event | equity | Confidential hedge fund holdings | 2013 | Agarwal; Jiang; Tang; Yang | Uncovering hedge fund skill from the portfolio holdings they hide | 공시를 늦춘 헤지펀드 보유 종목이 초과수익을 낸다.
+hedge-fund-activism | event | equity | Hedge fund activism | 2008 | Brav; Jiang; Partnoy; Thomas | Hedge fund activism, corporate governance, and firm performance | 행동주의 지분 공시 전후의 초과수익.
+short-sellers-news | event | equity | Short sellers and news | 2012 | Engelberg; Reed; Ringgenberg | How are shorts informed? Short sellers, news, and information processing | 공매도자의 우위가 뉴스 직후의 해석 능력에서 나옴을 보인다.
+earnings-announcement-volume | event | equity | Earnings announcement premium and volume | 2007 | Frazzini; Lamont | The earnings announcement premium and trading volume | 발표가 예정된 달에 종목을 보유하면 초과수익이 나며, 과거 발표 때 거래량이 크게 늘던 종목에서 더 크다.

@@ -1,0 +1,25 @@
+# Technical trading rules and their academic tests
+# id | category | asset | name | year | authors | title | summary (ko) [| ref]
+filter-rules | technical | equity | Filter rules | 1966 | Fama; Blume | Filter rules and stock-market trading | 일정 비율 이상 움직이면 따라가는 필터 규칙의 수익성을 검증한다.
+moving-average-rules | technical | equity | Moving-average and trading-range break rules | 1992 | Brock; Lakonishok; LeBaron | Simple technical trading rules and the stochastic properties of stock returns | 이동평균·박스권 돌파 규칙을 90년 지수 자료로 검정한다.
+technical-rules-costs | technical | equity | Technical rules after costs | 1998 | Bessembinder; Chan | Market efficiency and the returns to technical analysis | 기술적 규칙의 수익이 거래비용을 넘는지 따진다.
+chart-pattern-recognition | technical | equity | Automated chart patterns | 2000 | Lo; Mamaysky; Wang | Foundations of technical analysis: Computational algorithms, statistical inference, and empirical implementation | 차트 패턴을 커널 회귀로 자동 인식해 정보력을 검정한다.
+technical-rules-snooping | technical | equity | Technical rules with snooping checks | 2005 | Hsu; Kuan | Reexamining the profitability of technical analysis with data snooping checks | 수만 개 규칙을 데이터 탐색 보정과 함께 다시 검정한다.
+technical-rules-fdr | technical | equity | Technical rules under false discovery control | 2012 | Bajgrowicz; Scaillet | Technical trading revisited: False discoveries, persistence tests, and transaction costs | 거짓 발견 비율을 통제하면 기술적 규칙의 수익이 남지 않음을 보인다.
+technical-analysis-survey | technical | any | Technical analysis profitability survey | 2007 | Park; Irwin | What do we know about the profitability of technical analysis? | 기술적 분석 수익성 연구를 정리한 조사.
+moving-average-allocation | technical | equity | Moving averages in asset allocation | 2009 | Zhu; Zhou | Technical analysis: An asset allocation perspective on the use of moving averages | 이동평균 규칙이 배분 관점에서 가치를 더하는 조건을 보인다.
+technical-indicators-premium | technical | equity | Technical indicators and the equity premium | 2014 | Neely; Rapach; Tu; Zhou | Forecasting the equity risk premium: The role of technical indicators | 기술적 지표가 거시 변수만큼 주식 프리미엄을 예측한다.
+technical-cross-section | technical | equity | Cross-sectional profitability of technical analysis | 2013 | Han; Yang; Zhou | A new anomaly: The cross-sectional profitability of technical analysis | 변동성이 큰 종목군일수록 이동평균 타이밍 수익이 크다.
+trend-factor | technical | equity | Trend factor | 2016 | Han; Zhou; Zhu | A trend factor: Any economic gains from using information over investment horizons? | 여러 기간의 이동평균 신호를 묶은 추세 팩터.
+moving-average-distance | technical | equity | Moving average distance | 2021 | Avramov; Kaplanski; Subrahmanyam | Moving average distance as a predictor of equity returns | 단기와 장기 이동평균의 거리로 종목 수익률을 예측한다.
+candlestick-patterns | technical | equity | Candlestick patterns | 2006 | Marshall; Young; Rose | Candlestick technical trading strategies: Can they create value for investors? | 캔들 패턴 매매의 수익성을 부트스트랩으로 검정한다.
+opening-range-breakout | technical | futures | Opening range breakout | 2013 | Holmberg; Lonnbark; Lundstrom | Assessing the profitability of intraday opening range breakout strategies | 장 초반 범위 돌파 전략의 수익성을 검정한다.
+fx-technical-bootstrap | technical | fx | FX technical rules bootstrap | 1993 | Levich; Thomas | The significance of technical trading-rule profits in the foreign exchange market: a bootstrap approach | 외환 선물의 필터·이동평균 규칙 수익을 부트스트랩으로 검정한다.
+fx-technical-intervention | technical | fx | FX technical rules and intervention | 1999 | LeBaron | Technical trading rule profitability and foreign exchange intervention | 중앙은행 개입 기간을 빼면 외환 기술적 규칙의 수익이 크게 준다.
+fx-intraday-technical | technical | fx | Intraday FX technical trading | 2003 | Neely; Weller | Intraday technical trading in the foreign exchange market | 장중 외환 기술적 규칙이 비용을 넘지 못함을 보인다.
+fx-order-clustering | technical | fx | Order clustering and support-resistance | 2003 | Osler | Currency orders and exchange rate dynamics: An explanation for the predictive success of technical analysis | 손절·이익실현 주문의 군집이 지지선과 저항선을 만든다.
+fx-technical-survey | technical | fx | FX technical analysis survey | 2007 | Menkhoff; Taylor | The obstinate passion of foreign exchange professionals: Technical analysis | 외환 시장에서 기술적 분석이 쓰이는 이유와 근거를 정리한다.
+channel-breakout | technical | futures | Channel breakout (Donchian and Turtle rules) | 2007 | Faith | Way of the Turtle | 일정 기간 최고가를 돌파하면 사고 최저가를 이탈하면 판다. | nodoi:book
+wilder-indicators | technical | any | RSI, ATR and parabolic SAR | 1978 | Wilder | New Concepts in Technical Trading Systems | 상대강도지수·평균진폭·파라볼릭 등 지표를 제시한 책. | nodoi:book
+bollinger-bands | technical | any | Bollinger bands | 2001 | Bollinger | Bollinger on Bollinger Bands | 이동평균 위아래의 표준편차 밴드로 과열과 침체를 본다. | nodoi:book
+macd | technical | any | MACD | 2005 | Appel | Technical Analysis: Power Tools for Active Investors | 두 지수이동평균의 차이와 신호선 교차를 쓴다. | nodoi:book

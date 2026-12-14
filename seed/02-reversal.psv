@@ -1,0 +1,32 @@
+# Mean reversion and statistical arbitrage
+# id | category | asset | name | year | authors | title | summary (ko) [| ref]
+st-reversal | reversal | equity | Short-term reversal | 1990 | Jegadeesh | Evidence of predictable behavior of security returns | 지난달 많이 내린 종목을 사고 많이 오른 종목을 판다.
+weekly-reversal | reversal | equity | Weekly contrarian | 1990 | Lehmann | Fads, martingales, and market efficiency | 주간 수익률의 되돌림에 거는 역추세 전략.
+lt-reversal | reversal | equity | Long-term reversal | 1985 | De Bondt; Thaler | Does the stock market overreact? | 3~5년 수익률 하위 종목을 사고 상위 종목을 판다.
+contrarian-lead-lag | reversal | equity | Contrarian profits and lead-lag | 1990 | Lo; MacKinlay | When are contrarian profits due to stock market overreaction? | 역추세 수익의 상당 부분이 종목 간 선행·후행 관계에서 나옴을 보인다.
+reversal-liquidity | reversal | equity | Reversal as liquidity provision | 2012 | Nagel | Evaporating liquidity | 단기 반전 수익을 유동성 공급의 대가로 해석하고 변동성과 연결한다.
+reversal-industry-adjusted | reversal | equity | Residual reversal net of cash-flow news | 2014 | Da; Liu; Schaumburg | A closer look at the short-term return reversal | 업종 수익률과 이익 추정치 변화로 설명되는 부분을 뺀 잔차 수익률로 반전 전략을 만든다.
+residual-reversal | reversal | equity | Short-term residual reversal | 2013 | Blitz; Huij; Lansdorp; Verbeek | Short-term residual reversal | 팩터 노출을 걷어 낸 잔차 수익률로 반전 전략을 만든다.
+pairs-distance | reversal | equity | Pairs trading (distance method) | 2006 | Gatev; Goetzmann; Rouwenhorst | Pairs trading: Performance of a relative-value arbitrage rule | 과거 가격 경로가 가장 가까운 두 종목의 괴리가 벌어지면 반대로 건다.
+pairs-ou | reversal | equity | Pairs trading (mean-reverting spread model) | 2005 | Elliott; van der Hoek; Malcolm | Pairs trading | 스프레드를 평균회귀 확률과정으로 두고 진입·청산을 정한다.
+pairs-decline | reversal | equity | Pairs trading decline | 2010 | Do; Faff | Does simple pairs trading still work? | 페어 트레이딩 수익이 2000년대 들어 줄었음을 보인다.
+pairs-costs | reversal | equity | Pairs trading after costs | 2012 | Do; Faff | Are pairs trading profits robust to trading costs? | 거래비용을 넣으면 페어 트레이딩 수익이 얼마나 남는지 본다.
+pairs-three-methods | reversal | equity | Pairs trading: distance, cointegration, copula | 2016 | Rad; Low; Faff | The profitability of pairs trading strategies: distance, cointegration and copula methods | 세 가지 짝 선정 방식을 같은 자료로 비교한다.
+pairs-review | reversal | equity | Pairs trading review | 2017 | Krauss | Statistical arbitrage pairs trading strategies: Review and outlook | 페어 트레이딩 방법론 다섯 갈래를 정리한 조사.
+pca-statarb | reversal | equity | PCA and ETF residual statistical arbitrage | 2010 | Avellaneda; Lee | Statistical arbitrage in the US equities market | 팩터로 설명되지 않는 잔차가 평균으로 돌아오는 데 건다.
+ou-optimal-thresholds | reversal | any | Optimal thresholds for mean-reversion trading | 2010 | Bertram | Analytic solutions for optimal statistical arbitrage trading | 평균회귀 과정에서 기대수익을 최대로 하는 진입·청산선을 해석적으로 구한다.
+ou-stop-loss | reversal | any | Optimal mean reversion trading with stop-loss | 2015 | Leung; Li | Optimal mean reversion trading with transaction costs and stop-loss exit | 거래비용과 손절을 넣은 평균회귀 최적 정지 문제.
+deep-statarb | reversal | equity | Deep learning statistical arbitrage | 2021 | registry | Deep learning statistical arbitrage | 잔차 시계열에서 신경망으로 신호와 배분을 함께 학습한다. | arxiv:2106.04028
+ml-statarb-sp500 | reversal | equity | Machine-learning statistical arbitrage on the S&P 500 | 2017 | Krauss; Do; Huck | Deep neural networks, gradient-boosted trees, random forests: Statistical arbitrage on the S&P 500 | 세 가지 모형으로 다음 날 초과수익 확률을 예측해 상·하위를 매매한다.
+lstm-statarb | reversal | equity | LSTM market prediction | 2018 | Fischer; Krauss | Deep learning with long short-term memory networks for financial market predictions | 순환 신경망으로 종목별 다음 날 방향을 예측한다.
+index-arbitrage | reversal | futures | Index-futures arbitrage | 1988 | MacKinlay; Ramaswamy | Index-futures arbitrage and the behavior of stock index futures prices | 지수 선물과 현물 바스켓의 괴리가 비용 범위를 넘으면 차익을 건다.
+etf-arbitrage | reversal | equity | ETF arbitrage | 2013 | Marshall; Nguyen; Visaltanachoti | ETF arbitrage: Intraday evidence | 같은 지수를 추종하는 ETF 사이의 장중 가격 괴리를 거래한다.
+dual-listed-arbitrage | reversal | equity | Dual-listed company arbitrage | 2009 | De Jong; Rosenthal; van Dijk | The risk and return of arbitrage in dual-listed companies | 이중 상장 기업의 두 주식 가격 괴리를 거래한다.
+closed-end-fund-arbitrage | reversal | equity | Costly arbitrage in closed-end funds | 1996 | Pontiff | Costly arbitrage: Evidence from closed-end funds | 복제하기 어렵고 보유 비용이 큰 폐쇄형 펀드일수록 순자산가치와의 괴리가 크게 남음을 보인다.
+algo-trading-book | reversal | any | Mean-reversion and momentum strategy handbook | 2013 | Chan | Algorithmic Trading: Winning Strategies and Their Rationale | 공적분·칼만 필터 기반 평균회귀 전략을 실무 관점에서 정리한 책. | nodoi:book
+reversal-liquidity-autocorrelation | reversal | equity | Liquidity and return autocorrelation | 2006 | Avramov; Chordia; Goyal | Liquidity and autocorrelations in individual stock returns | 단기 반전이 회전율이 높고 유동성이 낮은 종목에 몰려 있으나, 역추세 전략의 수익은 예상 거래비용보다 작음을 보인다.
+reversal-industries | reversal | equity | Intra-industry reversal | 2015 | Hameed; Mian | Industries and stock return reversals | 업종 안에서 계산한 반전 전략이 더 크고 꾸준하다.
+pairs-determinants | reversal | equity | Determinants of pairs trading profits | 2015 | Jacobs; Weber | On the determinants of pairs trading profitability | 여러 나라에서 페어 트레이딩 수익이 투자자의 주의력과 차익 한계에 따라 달라짐을 보인다.
+pairs-return-difference | reversal | equity | Pairs trading on return divergence | 2019 | Chen; Chen; Chen; Li | Empirical investigation of an equity pairs trading strategy | 짝 포트폴리오 대비 수익률 차이로 다음 달 수익률을 예측한다.
+pairs-trading-book | reversal | equity | Cointegration pairs trading handbook | 2004 | Vidyamurthy | Pairs Trading: Quantitative Methods and Analysis | 공적분으로 짝을 고르고 스프레드를 거래하는 방법을 정리한 책. | nodoi:book
+price-pressures | reversal | equity | Price pressures | 2014 | Hendershott; Menkveld | Price pressures | 시장조성자 재고가 만드는 일시적 가격 압력과 그 되돌림을 잰다.

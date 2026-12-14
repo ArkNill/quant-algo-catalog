@@ -1,0 +1,25 @@
+# Commodity futures strategies
+# id | category | asset | name | year | authors | title | summary (ko) [| ref]
+commodity-risk-premium | commodity | commodity | Commodity futures risk premium | 2006 | Gorton; Rouwenhorst | Facts and fantasies about commodity futures | 동일가중 원자재 선물 지수의 장기 위험 프리미엄.
+commodity-roll-return | commodity | commodity | Roll return and rebalancing | 2006 | Erb; Harvey | The strategic and tactical value of commodity futures | 원자재 수익의 원천이 롤 수익과 리밸런싱임을 보인다.
+commodity-inventory-basis | commodity | commodity | Inventories and the basis | 2013 | Gorton; Hayashi; Rouwenhorst | The fundamentals of commodity futures returns | 재고가 적을수록 베이시스와 위험 프리미엄이 커진다.
+commodity-term-structure | commodity | commodity | Basis-sorted commodity factors | 2014 | Szymanowska; de Roon; Nijman; van den Goorbergh | An anatomy of commodity futures risk premia | 현물 프리미엄과 기간 프리미엄으로 분해하고 베이시스 정렬 팩터를 만든다.
+commodity-basis-spread | commodity | commodity | Commodity basis spread | 2013 | Yang | Investment shocks and the commodity basis spread | 근월물이 원월물보다 비싼 원자재를 사고 그 반대인 원자재를 팔며, 이 수익 차이를 투자 충격 위험으로 설명한다.
+commodity-momentum | commodity | commodity | Commodity momentum | 2007 | Miffre; Rallis | Momentum strategies in commodity futures markets | 최근 수익률 상위 원자재 선물을 사고 하위를 판다.
+commodity-basis-momentum | commodity | commodity | Basis-momentum | 2019 | Boons; Prado | Basis-momentum | 근월물과 차근월물 모멘텀의 차이로 원자재 수익을 예측한다.
+commodity-momentum-term-structure | commodity | commodity | Momentum and term structure combined | 2010 | Fuertes; Miffre; Rallis | Tactical allocation in commodity futures markets: Combining momentum and term structure signals | 모멘텀과 기간구조 신호를 함께 쓴 이중 정렬.
+commodity-hedging-pressure | commodity | commodity | Hedging pressure | 2013 | Basu; Miffre | Capturing the risk premium of commodity futures: The role of hedging pressure | 실수요자 순포지션의 반대편에 서서 프리미엄을 받는다.
+commodity-hedgers-speculators | commodity | commodity | Hedger and speculator premiums | 2020 | Kang; Rouwenhorst; Tang | A tale of two premiums: The role of hedgers and speculators in commodity futures markets | 단기에는 투기자의 유동성 수요가 프리미엄을 만든다고 본다.
+commodity-three-factors | commodity | commodity | Commodity three-factor model | 2019 | Bakshi; Gao; Rossi | Understanding the sources of risk underlying the cross section of commodity returns | 평균·캐리·모멘텀 세 팩터로 원자재 수익을 설명한다.
+commodity-skewness | commodity | commodity | Commodity skewness | 2018 | Fernandez-Perez; Frijns; Fuertes; Miffre | The skewness of commodity futures returns | 왜도가 낮은 원자재 선물을 사고 높은 것을 판다.
+commodity-open-interest | commodity | commodity | Futures open interest signal | 2012 | Hong; Yogo | What does futures market interest tell us about the macroeconomy and asset prices? | 미결제 약정 증가가 원자재 수익률을 예측한다.
+commodity-financialization | commodity | commodity | Commodity financialization | 2012 | Tang; Xiong | Index investment and the financialization of commodities | 지수 투자 확대로 원자재 간 상관이 높아졌음을 보인다.
+crack-spread | commodity | commodity | Petroleum spread trading | 1999 | Girma; Paulson | Risk arbitrage opportunities in petroleum futures spreads | 원유와 정제품 선물 스프레드의 평균회귀를 거래한다.
+commodity-price-models | commodity | commodity | Stochastic commodity price models | 1997 | Schwartz | The stochastic behavior of commodity prices: Implications for valuation and hedging | 평균회귀와 편의 수익률을 넣은 원자재 가격 모형 세 가지.
+convenience-yield-model | commodity | commodity | Stochastic convenience yield | 1990 | Gibson; Schwartz | Stochastic convenience yield and the pricing of oil contingent claims | 편의 수익률이 확률적으로 변하는 2요인 원유 모형.
+commodity-hedging-pressure-risk | commodity | commodity | Hedging pressure and futures premiums | 1992 | Bessembinder | Systematic risk, hedging pressure, and risk premiums in futures markets | 헤저의 순포지션이 선물 위험 프리미엄을 설명한다.
+commodity-cross-hedging-pressure | commodity | futures | Cross-market hedging pressure | 2000 | de Roon; Nijman; Veld | Hedging pressure effects in futures markets | 자기 시장과 다른 시장의 헤징 압력이 선물 수익률을 설명한다.
+commodity-storage-theory | commodity | commodity | Theory of storage evidence | 1987 | Fama; French | Commodity futures prices: Some evidence on forecast power, premiums, and the theory of storage | 베이시스 변동을 보관 비용과 편의 수익률로 설명한다.
+commodity-common-factors | commodity | commodity | Common factors in commodity futures | 2014 | Daskalaki; Kostakis; Skiadopoulos | Are there common factors in individual commodity futures returns? | 거시 변수, 주식형 팩터, 원자재 고유 팩터 모형 가운데 어느 것도 원자재 선물 횡단면을 설명하지 못함을 보인다.
+commodity-factor-investing | commodity | commodity | Factor-based commodity investing | 2020 | Sakkas; Tessaromatis | Factor based commodity investing | 모멘텀·베이시스·베이시스 모멘텀 등 팩터 포트폴리오를 결합한다.
+commodity-investor-flows | commodity | commodity | Investor flows and oil prices | 2014 | Singleton | Investor flows and the 2008 boom/bust in oil prices | 지수 투자자와 운용역 포지션 변화가 원유 선물 수익률을 예측한다.

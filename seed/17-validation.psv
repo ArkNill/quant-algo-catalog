@@ -1,0 +1,63 @@
+# Backtest validation, replication and market efficiency
+# id | category | asset | name | year | authors | title | summary (ko) [| ref]
+efficient-markets | validation | any | Efficient markets hypothesis | 1970 | Fama | Efficient capital markets: A review of theory and empirical work | 가격이 정보를 반영하는 정도를 세 단계로 나눠 검토한다.
+efficient-markets-2 | validation | any | Efficient markets revisited | 1991 | Fama | Efficient capital markets: II | 수익률 예측 가능성 연구를 반영해 효율적 시장 논의를 갱신한다.
+informational-efficiency-paradox | validation | any | Grossman-Stiglitz paradox | 1980 | Grossman; Stiglitz | On the impossibility of informationally efficient markets | 정보 수집에 비용이 들면 가격이 정보를 완전히 반영할 수 없다. | nodoi:journal
+limits-of-arbitrage | validation | any | Limits of arbitrage | 1997 | Shleifer; Vishny | The limits of arbitrage | 자본 제약 때문에 차익거래가 괴리를 못 좁히는 조건.
+anomalies-and-efficiency | validation | equity | Anomalies after publication | 2003 | Schwert | Anomalies and market efficiency | 알려진 이상현상 다수가 발표 뒤 약해지거나 사라졌음을 보인다. | doi:10.1016/S1574-0102(03)01024-0
+data-snooping-bias | validation | equity | Data-snooping bias in asset pricing tests | 1990 | Lo; MacKinlay | Data-snooping biases in tests of financial asset pricing models | 자료를 보고 만든 정렬 기준이 검정을 편향시킴을 보인다.
+reality-check | validation | any | White's reality check | 2000 | White | A reality check for data snooping | 여러 전략 중 최고 성과가 우연인지 부트스트랩으로 검정한다.
+snooping-technical-rules | validation | equity | Data-snooping test of technical rules | 1999 | Sullivan; Timmermann; White | Data-snooping, technical trading rule performance, and the bootstrap | 수천 개 기술적 규칙에 데이터 탐색 보정을 적용한다.
+superior-predictive-ability | validation | any | Superior predictive ability test | 2005 | Hansen | A test for superior predictive ability | 현실성 검정의 검정력을 높인 개선판.
+stepwise-multiple-testing | validation | any | Stepwise multiple testing | 2005 | Romano; Wolf | Stepwise multiple testing as formalized data snooping | 어떤 전략들이 기준을 넘는지 단계적으로 가려내는 다중 검정.
+false-discovery-rate | validation | any | False discovery rate control | 1995 | Benjamini; Hochberg | Controlling the false discovery rate: A practical and powerful approach to multiple testing | 여러 검정에서 거짓 발견 비율을 통제하는 절차.
+stationary-bootstrap | validation | any | Stationary bootstrap | 1994 | Politis; Romano | The stationary bootstrap | 시계열 의존성을 유지하는 임의 길이 블록 부트스트랩.
+predictive-accuracy-test | validation | any | Diebold-Mariano test | 1995 | Diebold; Mariano | Comparing predictive accuracy | 두 예측의 정확도 차이가 유의한지 검정한다. | doi:10.1080/07350015.1995.10524599
+sharpe-ratio-statistics | validation | any | Statistics of Sharpe ratios | 2002 | Lo | The statistics of Sharpe ratios | 샤프 비율의 표본 분포와 자기상관 보정.
+sharpe-ratio-robust-test | validation | any | Robust Sharpe ratio test | 2008 | Ledoit; Wolf | Robust performance hypothesis testing with the Sharpe ratio | 두 전략의 샤프 비율 차이를 꼬리와 자기상관에 강건하게 검정한다.
+probabilistic-sharpe-ratio | validation | any | Probabilistic Sharpe ratio | 2012 | Bailey; Lopez de Prado | The Sharpe ratio efficient frontier | 표본 길이와 왜도·첨도를 반영해 샤프 비율의 신뢰도를 계산한다.
+deflated-sharpe-ratio | validation | any | Deflated Sharpe ratio | 2014 | Bailey; Lopez de Prado | The deflated Sharpe ratio: Correcting for selection bias, backtest overfitting, and non-normality | 시도 횟수와 비정규성을 반영해 샤프 비율을 깎는다.
+backtest-overfitting-probability | validation | any | Probability of backtest overfitting | 2017 | Bailey; Borwein; Lopez de Prado; Zhu | The probability of backtest overfitting | 조합 대칭 교차검증으로 백테스트 과최적화 확률을 추정한다.
+minimum-backtest-length | validation | any | Minimum backtest length | 2014 | Bailey; Borwein; Lopez de Prado; Zhu | Pseudo-mathematics and financial charlatanism: The effects of backtest overfitting on out-of-sample performance | 시도 횟수가 많을수록 필요한 최소 백테스트 길이가 늘어남을 보인다.
+backtesting-haircut | validation | any | Sharpe ratio haircut | 2015 | Harvey; Liu | Backtesting | 다중 검정을 반영해 샤프 비율을 할인하는 방법.
+backtesting-protocol | validation | any | Backtesting protocol | 2019 | Arnott; Harvey; Markowitz | A backtesting protocol in the era of machine learning | 기계학습 시대의 백테스트 점검 항목을 제시한다.
+scientific-outlook | validation | any | p-hacking in financial economics | 2017 | Harvey | Presidential address: The scientific outlook in financial economics | 유의성 관행과 선택 편향 문제를 짚는다.
+factor-zoo | validation | equity | Factor zoo and the t greater than 3 hurdle | 2016 | Harvey; Liu; Zhu | … and the cross-section of expected returns | 316개 팩터를 집계하고 새 팩터의 유의 기준을 t 3.0으로 올리자고 제안한다.
+lucky-factors | validation | equity | Lucky factors | 2021 | Harvey; Liu | Lucky factors | 부트스트랩으로 우연히 유의해진 팩터를 걸러 낸다.
+replicating-anomalies | validation | equity | Replicating anomalies | 2020 | Hou; Xue; Zhang | Replicating anomalies | 452개 이상현상 중 65%가 소형주 영향을 통제하면 유의하지 않다.
+publication-decay | validation | equity | Post-publication decay | 2016 | McLean; Pontiff | Does academic research destroy stock return predictability? | 97개 예측 변수의 수익이 발표 뒤 58% 줄었다.
+global-publication-decay | validation | equity | Anomalies across the globe | 2020 | Jacobs; Mueller | Anomalies across the globe: Once public, no longer existent? | 발표 뒤 수익 감소가 미국 밖에서는 뚜렷하지 않음을 보인다.
+replication-crisis-jkp | validation | equity | Global factor replication | 2023 | Jensen; Kelly; Pedersen | Is there a replication crisis in finance? | 93개국 153개 팩터를 베이지안으로 재검증해 대부분 재현된다고 본다.
+open-source-asset-pricing | validation | equity | Open source asset pricing | 2022 | Chen; Zimmermann | Open source cross-sectional asset pricing | 300여 개 주식 신호를 공개 코드로 재현한다.
+publication-bias | validation | equity | Publication bias estimate | 2020 | Chen; Zimmermann | Publication bias and the cross-section of stock returns | 출판 편향을 보정해도 수익 축소 폭이 크지 않다고 추정한다.
+anomalies-false-rejections | validation | equity | Two million strategies | 2020 | Chordia; Goyal; Saretto | Anomalies and false rejections | 200만 개 전략을 만들어 거짓 발견 비율을 추정한다.
+thousands-of-alpha-tests | validation | any | Thousands of alpha tests | 2021 | Giglio; Liao; Xiu | Thousands of alpha tests | 다수 펀드의 알파를 거짓 발견 통제 아래에서 검정한다.
+independent-characteristics | validation | equity | Independent characteristics | 2017 | Green; Hand; Zhang | The characteristics that provide independent information about average U.S. monthly stock returns | 94개 특성 중 독립 정보를 주는 것은 소수임을 보인다.
+pre-sample-anomalies | validation | equity | Pre-sample history of anomalies | 2018 | Linnainmaa; Roberts | The history of the cross-section of stock returns | 원 논문 표본 이전 기간 자료로 이상현상을 다시 검증한다.
+peer-review-vs-data-mining | validation | equity | Peer review versus data mining | 2022 | registry | Does peer-reviewed research help predict stock returns? | 데이터 마이닝으로 찾은 신호와 학술지 신호의 표본 밖 성과를 비교한다. | arxiv:2212.10317
+most-findings-true | validation | equity | Bounds on false discoveries | 2022 | registry | Most claimed statistical findings in cross-sectional return predictability are likely true | 거짓 발견 비율의 상한을 추정해 다수 발견이 참이라고 본다. | arxiv:2206.15365
+anomaly-trading-costs | validation | equity | Trading costs of anomalies | 2016 | Novy-Marx; Velikov | A taxonomy of anomalies and their trading costs | 이상현상별 회전율과 거래비용을 계산해 순수익을 본다.
+anomaly-net-returns | validation | equity | Net expected returns of anomalies | 2023 | Chen; Velikov | Zeroing in on the expected returns of anomalies | 거래비용과 발표 후 감쇠를 반영하면 이상현상의 기대수익이 0에 가깝다.
+survivorship-bias | validation | any | Survivorship bias | 1992 | Brown; Goetzmann; Ibbotson; Ross | Survivorship bias in performance studies | 살아남은 펀드만 보면 성과 지속성이 과장됨을 보인다.
+delisting-bias | validation | equity | Delisting bias | 1997 | Shumway | The delisting bias in CRSP data | 상장폐지 수익률 누락이 수익률을 과대평가하게 만든다.
+fund-false-discoveries | validation | any | False discoveries in fund alphas | 2010 | Barras; Scaillet; Wermers | False discoveries in mutual fund performance: Measuring luck in estimated alphas | 유의한 알파 중 운으로 생긴 비율을 추정한다.
+luck-versus-skill | validation | any | Luck versus skill | 2010 | Fama; French | Luck versus skill in the cross-section of mutual fund returns | 부트스트랩으로 펀드 성과에서 운과 실력을 가린다.
+hedge-fund-benchmarks | validation | multi | Seven-factor hedge fund model | 2004 | Fung; Hsieh | Hedge fund benchmarks: A risk-based approach | 헤지펀드 수익을 일곱 가지 위험 요인으로 설명한다.
+quant-meltdown-2007 | validation | equity | August 2007 quant unwind | 2011 | Khandani; Lo | What happened to the quants in August 2007? Evidence from factors and transactions data | 2007년 8월 퀀트 펀드 동반 손실을 역추세 전략으로 재현한다.
+crowded-trades | validation | equity | Crowded trades and tail risk | 2022 | Brown; Howard; Lundblad | Crowded trades and tail risk | 헤지펀드가 몰린 종목이 청산 국면에 큰 손실을 낸다.
+arbitrage-crashes | validation | credit | Arbitrage crashes | 2012 | Mitchell; Pulvino | Arbitrage crashes and the speed of capital | 2008년 차익 포지션의 동반 붕괴와 느린 자본 복귀.
+strategy-catalog-151 | validation | multi | 151 trading strategies | 2018 | Kakushadze; Serur | 151 Trading Strategies | 자산군별 매매 전략 151개를 수식과 함께 모은 책.
+advances-financial-ml-book | validation | any | Financial machine-learning workflow | 2018 | Lopez de Prado | Advances in Financial Machine Learning | 삼중 장벽 라벨·메타 라벨·겹침 제거 교차검증 등 실무 기법을 묶은 책. | nodoi:book
+efficiently-inefficient-book | validation | multi | Efficiently inefficient markets | 2015 | Pedersen | Efficiently Inefficient: How Smart Money Invests and Market Prices Are Determined | 헤지펀드 전략 유형별 수익 원천과 한계를 설명한 책. | nodoi:book
+model-confidence-set | validation | any | Model confidence set | 2011 | Hansen; Lunde; Nason | The model confidence set | 주어진 신뢰수준에서 최선 모형을 포함하는 집합을 구한다. | doi:10.3982/ECTA5771
+nested-model-test | validation | any | Clark-West test | 2007 | Clark; West | Approximately normal tests for equal predictive accuracy in nested models | 포함 관계에 있는 두 예측 모형의 정확도를 비교한다.
+conditional-predictive-ability | validation | any | Giacomini-White test | 2006 | Giacomini; White | Tests of conditional predictive ability | 조건부 예측력의 차이를 검정한다.
+fund-stars-bootstrap | validation | any | Bootstrap test of fund alphas | 2006 | Kosowski; Timmermann; Wermers; White | Can mutual fund "stars" really pick stocks? New evidence from a bootstrap analysis | 부트스트랩으로 상위 펀드의 알파가 운인지 가린다.
+comparing-models | validation | equity | Bayesian model comparison | 2018 | Barillas; Shanken | Comparing asset pricing models | 팩터 모형들을 베이지안 방식으로 한꺼번에 비교한다.
+skeptical-appraisal | validation | equity | Skeptical appraisal of asset pricing tests | 2010 | Lewellen; Nagel; Shanken | A skeptical appraisal of asset pricing tests | 정렬 포트폴리오의 팩터 구조가 강해 설명력 지표가 쉽게 높아짐을 보인다.
+interpreting-factor-models | validation | equity | Interpreting factor models | 2018 | Kozak; Nagel; Santosh | Interpreting factor models | 소수 주성분이 잘 맞는 것으로는 합리적 가격인지 가릴 수 없다.
+bayesian-factor-zoo | validation | equity | Bayesian factor zoo | 2023 | Bryzgalova; Huang; Julliard | Bayesian solutions for the factor zoo: We just ran two quadrillion models | 약한 팩터 문제를 다루며 수많은 모형 조합을 베이지안으로 평균한다.
+anomaly-cost-reality | validation | equity | Real-world costs of anomalies | 2020 | Patton; Weller | What you see is not what you get: The costs of trading market anomalies | 펀드의 실제 성과로 이상현상의 실행 비용을 역산한다.
+model-comparison-costs | validation | equity | Model comparison with transaction costs | 2023 | Detzel; Novy-Marx; Velikov | Model comparison with transaction costs | 거래비용을 넣으면 팩터 모형의 우열이 바뀐다.
+characteristics-with-costs | validation | equity | Characteristics under transaction costs | 2020 | DeMiguel; Martin-Utrera; Nogales; Uppal | A transaction-cost perspective on the multitude of firm characteristics | 특성을 결합하면 거래가 상쇄돼 유의한 특성 수가 늘어난다.
+adaptive-markets | validation | any | Adaptive markets hypothesis | 2004 | Lo | The adaptive markets hypothesis | 시장 효율성이 환경과 참여자에 따라 변한다는 가설.

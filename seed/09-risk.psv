@@ -1,0 +1,61 @@
+# Risk, volatility and time-series models
+# id | category | asset | name | year | authors | title | summary (ko) [| ref]
+arch | risk | any | ARCH | 1982 | Engle | Autoregressive conditional heteroscedasticity with estimates of the variance of United Kingdom inflation | 분산이 과거 충격 크기에 따라 변하는 모형.
+garch | risk | any | GARCH | 1986 | Bollerslev | Generalized autoregressive conditional heteroskedasticity | 과거 분산까지 넣은 조건부 분산 모형.
+egarch | risk | any | EGARCH | 1991 | Nelson | Conditional heteroskedasticity in asset returns: A new approach | 하락 충격이 변동성을 더 키우는 비대칭을 로그 분산으로 담는다.
+gjr-garch | risk | any | GJR-GARCH | 1993 | Glosten; Jagannathan; Runkle | On the relation between the expected value and the volatility of the nominal excess return on stocks | 음의 충격에 추가 항을 둔 비대칭 분산 모형.
+bekk | risk | any | BEKK multivariate GARCH | 1995 | Engle; Kroner | Multivariate simultaneous generalized ARCH | 양의 정부호를 보장하는 다변량 분산 모형.
+dcc | risk | any | Dynamic conditional correlation | 2002 | Engle | Dynamic conditional correlation: A simple class of multivariate generalized autoregressive conditional heteroskedasticity models | 시간에 따라 변하는 상관을 적은 모수로 추정한다.
+garch-forecast-comparison | risk | any | Volatility model forecast comparison | 2005 | Hansen; Lunde | A forecast comparison of volatility models: does anything beat a GARCH(1,1)? | 330개 분산 모형의 예측력을 비교한다.
+volatility-forecast-evaluation | risk | any | Evaluating volatility forecasts | 1998 | Andersen; Bollerslev | Answering the skeptics: Yes, standard volatility models do provide accurate forecasts | 고빈도 실현 변동성으로 평가하면 분산 모형의 예측이 정확함을 보인다.
+stochastic-volatility-inference | risk | any | Stochastic volatility estimation | 1998 | Kim; Shephard; Chib | Stochastic volatility: Likelihood inference and comparison with ARCH models | 확률 변동성 모형을 표본추출 기법으로 추정한다.
+realized-volatility | risk | any | Realized volatility | 2003 | Andersen; Bollerslev; Diebold; Labys | Modeling and forecasting realized volatility | 고빈도 수익률 제곱합으로 변동성을 관측값처럼 다룬다.
+har-rv | risk | any | HAR-RV | 2009 | Corsi | A simple approximate long-memory model of realized volatility | 일·주·월 실현 변동성의 회귀로 변동성을 예측한다.
+realized-garch | risk | any | Realized GARCH | 2012 | Hansen; Huang; Shek | Realized GARCH: a joint model for returns and realized measures of volatility | 수익률과 실현 변동성 측정치를 함께 모형화한다.
+two-scales-rv | risk | any | Two-scales realized volatility | 2005 | Zhang; Mykland; Ait-Sahalia | A tale of two time scales: Determining integrated volatility with noisy high-frequency data | 두 표본 주기를 결합해 미시구조 잡음을 제거한다.
+realized-kernels | risk | any | Realized kernels | 2008 | Barndorff-Nielsen; Hansen; Lunde; Shephard | Designing realized kernels to measure the ex post variation of equity prices in the presence of noise | 커널 가중으로 잡음에 강한 실현 분산을 추정한다. | doi:10.3982/ECTA6495
+bipower-variation | risk | any | Bipower variation | 2004 | Barndorff-Nielsen; Shephard | Power and bipower variation with stochastic volatility and jumps | 점프와 연속 변동을 분리해 추정한다.
+parkinson-volatility | risk | any | Parkinson range estimator | 1980 | Parkinson | The extreme value method for estimating the variance of the rate of return | 고가·저가 범위로 변동성을 추정한다.
+garman-klass-volatility | risk | any | Garman-Klass estimator | 1980 | Garman; Klass | On the estimation of security price volatilities from historical data | 시가·고가·저가·종가를 모두 쓰는 변동성 추정량.
+rogers-satchell-volatility | risk | any | Rogers-Satchell estimator | 1991 | Rogers; Satchell | Estimating variance from high, low and closing prices | 추세가 있어도 편향되지 않는 범위 기반 변동성 추정량.
+yang-zhang-volatility | risk | any | Yang-Zhang estimator | 2000 | Yang; Zhang | Drift-independent volatility estimation based on high, low, open, and close prices | 추세와 시가 갭에 영향받지 않는 변동성 추정량.
+riskmetrics | risk | any | RiskMetrics exponentially weighted volatility | 1996 | J.P. Morgan; Reuters | RiskMetrics Technical Document | 지수 가중 변동성과 분산-공분산 방식의 위험 측정 표준. | nodoi:report
+coherent-risk-measures | risk | any | Coherent risk measures | 1999 | Artzner; Delbaen; Eber; Heath | Coherent measures of risk | 위험 측도가 갖춰야 할 네 가지 공리를 제시한다.
+expected-shortfall | risk | any | Expected shortfall coherence | 2002 | Acerbi; Tasche | On the coherence of expected shortfall | 꼬리 손실 기댓값이 일관된 위험 측도임을 보인다.
+evt-tail-risk | risk | any | Extreme value tail risk | 2000 | McNeil; Frey | Estimation of tail-related risk measures for heteroscedastic financial time series: an extreme value approach | 분산 모형의 잔차에 극단값 이론을 적용해 꼬리 위험을 잰다.
+caviar | risk | any | CAViaR | 2004 | Engle; Manganelli | CAViaR: Conditional autoregressive value at risk by regression quantiles | 분위수 자체를 자기회귀로 모형화한다.
+var-backtest-kupiec | risk | any | VaR exception test | 1995 | Kupiec | Techniques for verifying the accuracy of risk measurement models | 예외 발생 빈도로 위험 모형을 검정한다.
+var-backtest-christoffersen | risk | any | Conditional coverage test | 1998 | Christoffersen | Evaluating interval forecasts | 예외의 빈도와 독립성을 함께 검정한다.
+cointegration | risk | any | Engle-Granger cointegration | 1987 | Engle; Granger | Co-integration and error correction: Representation, estimation, and testing | 비정상 시계열들의 장기 균형 관계를 검정한다.
+johansen-cointegration | risk | any | Johansen cointegration test | 1991 | Johansen | Estimation and hypothesis testing of cointegration vectors in Gaussian vector autoregressive models | 여러 시계열의 공적분 벡터 수를 추정·검정한다.
+unit-root-test | risk | any | Dickey-Fuller unit root test | 1979 | Dickey; Fuller | Distribution of the estimators for autoregressive time series with a unit root | 시계열이 단위근을 갖는지 검정한다.
+variance-ratio-test | risk | equity | Variance ratio test | 1988 | Lo; MacKinlay | Stock market prices do not follow random walks: Evidence from a simple specification test | 기간별 분산 비율로 임의보행 가설을 검정한다.
+long-memory-test | risk | equity | Long-memory test | 1991 | Lo | Long-term memory in stock market prices | 단기 의존성에 강건한 장기 기억 검정.
+fractional-differencing | risk | any | Fractional differencing | 1981 | Hosking | Fractional differencing | 장기 기억을 남기면서 시계열을 정상화한다.
+regime-switching | risk | any | Markov regime switching | 1989 | Hamilton | A new approach to the economic analysis of nonstationary time series and the business cycle | 숨은 국면이 바뀌는 마코프 전환 모형.
+kalman-filter | risk | any | Kalman filter | 1960 | Kalman | A new approach to linear filtering and prediction problems | 잡음 섞인 관측에서 숨은 상태를 순차 추정한다.
+fama-macbeth | validation | equity | Fama-MacBeth regression | 1973 | Fama; MacBeth | Risk, return, and equilibrium: Empirical tests | 매 기간 횡단면 회귀를 돌려 위험 프리미엄을 추정한다.
+nelson-siegel | risk | rates | Nelson-Siegel yield curve | 1987 | Nelson; Siegel | Parsimonious modeling of yield curves | 수준·기울기·곡률 세 성분으로 금리 곡선을 맞춘다.
+dynamic-nelson-siegel | risk | rates | Dynamic Nelson-Siegel | 2006 | Diebold; Li | Forecasting the term structure of government bond yields | 세 성분을 시계열로 예측해 금리 곡선을 전망한다.
+yield-curve-pca | risk | rates | Yield curve principal components | 1991 | Litterman; Scheinkman | Common factors affecting bond returns | 채권 수익률 변동을 세 주성분으로 설명한다.
+hawkes-process | risk | any | Hawkes process | 1971 | Hawkes | Spectra of some self-exciting and mutually exciting point processes | 사건이 다음 사건의 발생률을 높이는 자기 흥분 점 과정.
+hawkes-in-finance | risk | any | Hawkes processes in finance | 2015 | Bacry; Mastromatteo; Muzy | Hawkes processes in finance | 주문 흐름과 변동성 군집에 호크스 과정을 적용한 조사.
+time-varying-copula | risk | fx | Time-varying copula | 2006 | Patton | Modelling asymmetric exchange rate dependence | 시간에 따라 변하는 코풀라로 비대칭 의존성을 모형화한다.
+gas-models | risk | any | Generalized autoregressive score models | 2013 | Creal; Koopman; Lucas | Generalized autoregressive score models with applications | 우도의 기울기로 시변 모수를 갱신하는 모형군.
+heavy-tails | risk | any | Heavy-tailed price changes | 1963 | Mandelbrot | The variation of certain speculative prices | 가격 변화가 정규분포보다 꼬리가 두껍다는 고전 결과.
+stylized-facts | risk | any | Stylized facts of returns | 2001 | Cont | Empirical properties of asset returns: stylized facts and statistical issues | 두꺼운 꼬리와 변동성 군집 등 수익률의 경험적 성질을 정리한다.
+news-impact-curve | risk | any | News impact curve | 1993 | Engle; Ng | Measuring and testing the impact of news on volatility | 충격의 부호와 크기가 변동성에 주는 영향을 곡선으로 나타낸다.
+figarch | risk | any | FIGARCH | 1996 | Baillie; Bollerslev; Mikkelsen | Fractionally integrated generalized autoregressive conditional heteroskedasticity | 변동성의 장기 기억을 담는 분수 적분 분산 모형.
+aparch | risk | any | Asymmetric power ARCH | 1993 | Ding; Granger; Engle | A long memory property of stock market returns and a new model | 절대 수익률의 거듭제곱이 긴 시차까지 자기상관을 가짐을 보이고, 변동성 식의 거듭제곱 지수와 비대칭을 자료에서 추정하는 모형을 제안한다.
+harq | risk | any | HARQ | 2016 | Bollerslev; Patton; Quaedvlieg | Exploiting the errors: A simple approach for improved volatility forecasting | 실현 변동성의 측정 오차 크기에 따라 예측 계수를 조절한다.
+volatility-proxy-loss | risk | any | Robust loss functions for volatility forecasts | 2011 | Patton | Volatility forecast comparison using imperfect volatility proxies | 잡음 섞인 변동성 대용치로도 순위가 유지되는 손실 함수를 가린다.
+realized-vol-distribution | risk | equity | Distribution of realized volatility | 2001 | Andersen; Bollerslev; Diebold; Ebens | The distribution of realized stock return volatility | 실현 변동성의 분포와 긴 기억을 실증한다.
+covar | risk | any | CoVaR | 2016 | Adrian; Brunnermeier | CoVaR | 한 기관이 곤경에 빠졌을 때의 시스템 위험 수준을 잰다.
+systemic-expected-shortfall | risk | any | Systemic expected shortfall | 2017 | Acharya; Pedersen; Philippon; Richardson | Measuring systemic risk | 시스템이 자본 부족일 때 각 기관이 기여하는 손실을 잰다.
+extreme-correlation | risk | equity | Extreme correlation | 2001 | Longin; Solnik | Extreme correlation of international equity markets | 하락장에서 국가 간 상관이 높아짐을 극단값 이론으로 보인다.
+asymmetric-correlation | risk | equity | Asymmetric correlations | 2002 | Ang; Chen | Asymmetric correlations of equity portfolios | 하락 때의 상관이 상승 때보다 높음을 검정한다.
+acd | risk | any | Autoregressive conditional duration | 1998 | Engle; Russell | Autoregressive conditional duration: A new model for irregularly spaced transaction data | 체결 간격을 조건부 과정으로 모형화한다.
+newey-west | validation | any | Newey-West covariance estimator | 1987 | Newey; West | A simple, positive semi-definite, heteroskedasticity and autocorrelation consistent covariance matrix | 이분산과 자기상관에 강건한 표준오차.
+gmm | validation | any | Generalized method of moments | 1982 | Hansen | Large sample properties of generalized method of moments estimators | 적률 조건으로 모수를 추정하는 일반 틀.
+grs-test | validation | equity | GRS test | 1989 | Gibbons; Ross; Shanken | A test of the efficiency of a given portfolio | 여러 자산의 알파가 동시에 0인지 검정한다.
+phillips-perron | risk | any | Phillips-Perron unit root test | 1988 | Phillips; Perron | Testing for a unit root in time series regression | 자기상관에 강건한 단위근 검정.

@@ -1,0 +1,50 @@
+# Carry, macro, return prediction and calendar effects
+# id | category | asset | name | year | authors | title | summary (ko) [| ref]
+carry | macro | multi | Carry across asset classes | 2018 | Koijen; Moskowitz; Pedersen; Vrugt | Carry | 가격이 그대로일 때 얻는 수익이 높은 자산을 사고 낮은 자산을 판다.
+forward-premium | macro | fx | Forward premium puzzle | 1984 | Fama | Forward and spot exchange rates | 선도 환율이 미래 현물 환율을 편향되게 예측함을 보인다.
+fx-random-walk | macro | fx | Random-walk benchmark for exchange rates | 1983 | Meese; Rogoff | Empirical exchange rate models of the seventies: Do they fit out of sample? | 환율 구조 모형이 표본 밖에서 임의보행을 못 이김을 보인다. | doi:10.1016/0022-1996(83)90017-X
+fx-carry-factors | macro | fx | Currency carry factors | 2011 | Lustig; Roussanov; Verdelhan | Common risk factors in currency markets | 금리 순으로 통화 포트폴리오를 만들어 캐리 팩터를 뽑는다.
+fx-carry-crash | macro | fx | Carry trades and crash risk | 2008 | Brunnermeier; Nagel; Pedersen | Carry trades and currency crashes | 캐리 통화의 급락 위험과 유동성 위축의 관계.
+fx-carry-volatility | macro | fx | Carry and FX volatility risk | 2012 | Menkhoff; Sarno; Schmeling; Schrimpf | Carry trades and global foreign exchange volatility | 캐리 수익을 외환 변동성 위험의 대가로 설명한다.
+fx-carry-hedged | macro | fx | Option-hedged carry trade | 2011 | Burnside; Eichenbaum; Kleshchelski; Rebelo | Do peso problems explain the returns to the carry trade? | 옵션으로 꼬리를 막은 캐리 전략의 수익을 잰다.
+dollar-carry | macro | fx | Dollar carry trade | 2014 | Lustig; Roussanov; Verdelhan | Countercyclical currency risk premia | 평균 선도 할인율에 따라 달러를 사거나 판다.
+fx-momentum | macro | fx | Currency momentum | 2012 | Menkhoff; Sarno; Schmeling; Schrimpf | Currency momentum strategies | 최근 수익률 상위 통화를 사고 하위 통화를 판다.
+fx-value | macro | fx | Currency value | 2017 | Menkhoff; Sarno; Schmeling; Schrimpf | Currency value | 실질환율이 싼 통화를 사고 비싼 통화를 판다.
+fx-order-flow | macro | fx | FX order flow | 2002 | Evans; Lyons | Order flow and exchange rate dynamics | 딜러 간 주문 흐름이 환율 변동의 큰 부분을 설명한다.
+commodity-currencies | macro | fx | Commodity currencies | 2010 | Chen; Rogoff; Rossi | Can exchange rates forecast commodity prices? | 원자재 수출국 통화가 원자재 가격을 선행한다.
+bond-risk-premia | macro | rates | Bond risk premia factor | 2005 | Cochrane; Piazzesi | Bond risk premia | 선도 금리의 한 조합이 채권 초과수익을 예측한다.
+forward-rate-information | macro | rates | Information in forward rates | 1987 | Fama; Bliss | The information in long-maturity forward rates | 선도-현물 금리 차이가 채권 초과수익을 예측한다. | nodoi:journal
+intl-bond-returns | macro | rates | Time-varying international bond returns | 1995 | Ilmanen | Time-varying expected returns in international bond markets | 기간 스프레드 등 소수 변수로 각국 채권 초과수익을 예측한다.
+equity-premium-prediction | macro | equity | Equity premium prediction test | 2008 | Welch; Goyal | A comprehensive look at the empirical performance of equity premium prediction | 주식 프리미엄 예측 변수들이 표본 밖에서 얼마나 버티는지 검증한다.
+equity-premium-restrictions | macro | equity | Restricted equity premium forecasts | 2008 | Campbell; Thompson | Predicting excess stock returns out of sample: Can anything beat the historical average? | 부호 제약을 걸면 예측 변수가 표본 밖에서도 쓸모가 있다.
+forecast-combination | macro | equity | Forecast combination | 2010 | Rapach; Strauss; Zhou | Out-of-sample equity premium prediction: Combination forecasts and links to the real economy | 여러 예측 변수의 예측을 평균하면 표본 밖 성과가 안정된다.
+dividend-price-ratio | macro | equity | Dividend-price ratio | 1988 | Campbell; Shiller | The dividend-price ratio and expectations of future dividends and discount factors | 배당수익률로 장기 주식 수익률을 예측한다.
+vrp-return-prediction | macro | equity | Variance risk premium as predictor | 2009 | Bollerslev; Tauchen; Zhou | Expected stock returns and variance risk premia | 분산 위험 프리미엄으로 분기 단위 주식 수익률을 예측한다.
+global-taa | macro | multi | Global tactical asset allocation | 2008 | Blitz; van Vliet | Global tactical cross-asset allocation: Applying value and momentum across asset classes | 자산군 사이에 가치와 모멘텀을 적용해 배분한다.
+pre-fomc-drift | macro | equity | Pre-FOMC announcement drift | 2015 | Lucca; Moench | The pre-FOMC announcement drift | 통화정책 회의 발표 전 24시간에 주식 초과수익이 몰린다.
+presidential-cycle | macro | equity | Presidential cycle | 2003 | Santa-Clara; Valkanov | The presidential puzzle: Political cycles and the stock market | 집권 정당에 따라 주식 초과수익이 달라짐을 보인다.
+return-seasonalities | macro | multi | Return seasonalities | 2016 | Keloharju; Linnainmaa; Nyberg | Return seasonalities | 달·요일별 수익률 계절성이 여러 자산군에서 반복된다.
+halloween-effect | macro | equity | Halloween effect | 2002 | Bouman; Jacobsen | The Halloween indicator, "Sell in May and go away": Another puzzle | 11~4월에만 주식을 보유하는 계절 전략.
+turn-of-month | macro | equity | Monthly effect (first half of the month) | 1987 | Ariel | A monthly effect in stock returns | 수익률이 전달 마지막 거래일부터 그 달 전반부까지에 몰린다.
+weekend-effect | macro | equity | Weekend effect | 1980 | French | Stock returns and the weekend effect | 월요일 수익률이 유의하게 낮다.
+january-effect | macro | equity | January effect | 1983 | Keim | Size-related anomalies and stock return seasonality: Further empirical evidence | 소형주 초과수익이 1월 초에 몰린다.
+holiday-effect | macro | equity | Pre-holiday effect | 1990 | Ariel | High stock returns before holidays: Existence and evidence on possible causes | 휴일 전날 수익률이 평소보다 높다.
+seasonal-anomalies-90y | macro | equity | Calendar anomalies over ninety years | 1988 | Lakonishok; Smidt | Are seasonal anomalies real? A ninety-year perspective | 90년 자료로 달력 효과를 다시 검증한다.
+overnight-intraday | macro | equity | Overnight versus intraday returns | 2019 | Lou; Polk; Skouras | A tug of war: Overnight versus intraday expected returns | 밤사이 수익과 장중 수익이 종목별로 반대 방향으로 지속된다.
+intraday-periodicity | macro | equity | Intraday return periodicity | 2010 | Heston; Korajczyk; Sadka | Intraday patterns in the cross-section of stock returns | 같은 시간대의 수익률이 며칠에 걸쳐 반복된다.
+expected-returns-book | macro | multi | Expected returns across asset classes | 2011 | Ilmanen | Expected Returns: An Investor's Guide to Harvesting Market Rewards | 자산군·전략·위험 요인별 기대수익의 근거를 정리한 책. | nodoi:book
+predictive-regression-bias | macro | equity | Predictive regression bias | 1999 | Stambaugh | Predictive regressions | 지속성이 큰 예측 변수를 쓴 회귀의 소표본 편향을 보인다.
+cay | macro | equity | Consumption-wealth ratio | 2001 | Lettau; Ludvigson | Consumption, aggregate wealth, and expected stock returns | 소비·자산·소득의 장기 관계에서 벗어난 정도가 주식 수익률을 예측한다.
+predictability-is-it-there | macro | equity | Short-horizon predictability | 2007 | Ang; Bekaert | Stock return predictability: Is it there? | 배당수익률의 예측력은 단기에서 단기 금리와 함께일 때만 나타난다고 본다.
+cross-section-present-values | macro | equity | Cross-section of valuation ratios | 2013 | Kelly; Pruitt | Market expectations in the cross-section of present values | 종목별 가치 비율의 횡단면에서 시장 수익률 예측 인자를 뽑는다.
+bond-cycle-factor | macro | rates | Cycle factor in Treasury returns | 2015 | Cieslak; Povala | Expected returns in Treasury bonds | 금리에서 추세 인플레이션을 뺀 주기 성분이 채권 초과수익을 예측한다.
+bond-macro-factors | macro | rates | Macro factors in bond risk premia | 2009 | Ludvigson; Ng | Macro factors in bond risk premia | 다수 거시 지표의 공통 인자가 채권 초과수익을 예측한다.
+fx-carry-regimes | macro | fx | Carry trade regimes | 2009 | Clarida; Davis; Pedersen | Currency carry trade regimes: Beyond the Fama regression | 변동성 국면에 따라 캐리 수익의 부호가 바뀐다.
+fx-momentum-moving-average | macro | fx | Currency momentum with moving averages | 2003 | Okunev; White | Do momentum-based strategies still work in foreign currency markets? | 이동평균 규칙으로 고른 통화 모멘텀이 1990년대에도 유지됨을 보인다.
+fx-carry-fundamentals | macro | fx | Carry trade with fundamentals | 2012 | Jorda; Taylor | The carry trade and fundamentals: Nothing to fear but FEER itself | 균형 환율 대비 고평가 여부를 더해 캐리의 급락 위험을 줄인다.
+fx-carry-drawdowns | macro | fx | Carry trade drawdowns | 2017 | Daniel; Hodrick; Lu | The carry trade: Risks and drawdowns | 달러 노출 여부에 따라 캐리 수익과 낙폭이 어떻게 달라지는지 본다.
+fx-carry-predictability | macro | fx | Predicting carry trade returns | 2013 | Bakshi; Panayotov | Predictability of currency carry trades and asset pricing implications | 원자재 수익률과 외환 변동성이 캐리 수익을 예측한다.
+fomc-cycle | macro | equity | FOMC cycle | 2019 | Cieslak; Morse; Vissing-Jorgensen | Stock returns over the FOMC cycle | 회의 주기의 짝수 주에 주식 초과수익이 몰린다.
+month-end-liquidity | macro | equity | Month-end liquidity effect | 2020 | Etula; Rinne; Suominen; Vaittinen | Dash for cash: Monthly market impact of institutional liquidity needs | 월말 지급 수요로 생기는 매도 압력과 그 뒤의 반등.
+infrequent-rebalancing | macro | equity | Infrequent rebalancing and seasonality | 2016 | Bogousslavsky | Infrequent rebalancing, return autocorrelation, and seasonality | 드물게 리밸런싱하는 투자자가 수익률 계절성을 만든다는 모형.
+pre-fomc-disappearing | macro | equity | Disappearing pre-FOMC drift | 2021 | Kurov; Wolfe; Gilbert | The disappearing pre-FOMC announcement drift | 회의 전 표류가 2015년 이후 표본에서 사라졌음을 보인다.

@@ -1,0 +1,63 @@
+# Portfolio construction and money management
+# id | category | asset | name | year | authors | title | summary (ko) [| ref]
+mean-variance | portfolio | any | Mean-variance optimization | 1952 | Markowitz | Portfolio selection | 기대수익과 분산의 균형으로 비중을 정한다. | doi:10.1111/j.1540-6261.1952.tb01525.x
+markowitz-enigma | portfolio | any | Estimation error in optimization | 1989 | Michaud | The Markowitz optimization enigma: Is 'optimized' optimal? | 평균-분산 최적화가 추정 오차를 증폭한다는 문제 제기.
+bayes-stein | portfolio | any | Bayes-Stein shrinkage of means | 1986 | Jorion | Bayes-Stein estimation for portfolio analysis | 기대수익 추정치를 공통 평균 쪽으로 축소한다.
+black-litterman | portfolio | any | Black-Litterman | 1992 | Black; Litterman | Global portfolio optimization | 시장 균형 수익률에 투자자 견해를 섞어 기대수익을 만든다.
+wrong-constraints-help | portfolio | any | Constraints as shrinkage | 2003 | Jagannathan; Ma | Risk reduction in large portfolios: Why imposing the wrong constraints helps | 공매도 금지 제약이 공분산 축소와 같은 효과를 냄을 보인다.
+norm-constrained | portfolio | any | Norm-constrained portfolios | 2009 | DeMiguel; Garlappi; Nogales; Uppal | A generalized approach to portfolio optimization: Improving performance by constraining portfolio norms | 비중 벡터의 노름을 제한해 표본 밖 성과를 높인다.
+one-over-n | portfolio | any | Equal weighting (1/N) | 2009 | DeMiguel; Garlappi; Uppal | Optimal versus naive diversification: How inefficient is the 1/N portfolio strategy? | 동일가중이 추정 오차 탓에 여러 최적화 기법을 표본 밖에서 이긴다.
+optimization-defense | portfolio | any | In defense of optimization | 2010 | Kritzman; Page; Turkington | In defense of optimization: The fallacy of 1/N | 긴 표본으로 입력을 추정하면 최적화가 동일가중을 이긴다는 반론.
+ledoit-wolf-shrinkage | portfolio | any | Linear covariance shrinkage | 2004 | Ledoit; Wolf | A well-conditioned estimator for large-dimensional covariance matrices | 표본 공분산을 단위행렬 쪽으로 축소한다.
+ledoit-wolf-constant-correlation | portfolio | any | Constant-correlation shrinkage | 2004 | Ledoit; Wolf | Honey, I shrunk the sample covariance matrix | 표본 공분산을 상수 상관 행렬 쪽으로 축소한다.
+nonlinear-shrinkage | portfolio | any | Nonlinear covariance shrinkage | 2017 | Ledoit; Wolf | Nonlinear shrinkage of the covariance matrix for portfolio selection: Markowitz meets Goldilocks | 고유값마다 다른 강도로 축소한다.
+random-matrix-cleaning | portfolio | any | Random-matrix correlation cleaning | 1999 | Laloux; Cizeau; Bouchaud; Potters | Noise dressing of financial correlation matrices | 무작위 행렬 이론으로 상관 행렬의 잡음 고유값을 걸러 낸다.
+factor-risk-model | portfolio | equity | Fundamental factor risk model | 1974 | Rosenberg | Extra-market components of covariance in security returns | 종목 수익률 공분산을 공통 팩터와 고유 위험으로 나눈다.
+minimum-variance | portfolio | equity | Minimum-variance portfolio | 2006 | Clarke; de Silva; Thorley | Minimum-variance portfolios in the U.S. equity market | 기대수익 추정 없이 분산만 최소화한다.
+maximum-diversification | portfolio | any | Maximum diversification | 2008 | Choueifaty; Coignard | Toward maximum diversification | 포트폴리오 변동성 대비 가중평균 변동성의 비율(분산 비율)을 최대화한다.
+equal-risk-contribution | portfolio | any | Equal risk contribution (risk parity) | 2010 | Maillard; Roncalli; Teiletche | The properties of equally weighted risk contribution portfolios | 모든 자산의 위험 기여도가 같아지도록 배분한다.
+risk-parity-diversification | portfolio | any | Risk parity and diversification | 2011 | Qian | Risk parity and diversification | 위험 기여 기준 분산의 논리를 설명한다.
+risk-parity-leverage-aversion | portfolio | multi | Leverage aversion and risk parity | 2012 | Asness; Frazzini; Pedersen | Leverage aversion and risk parity | 레버리지 기피가 리스크 패리티의 초과수익을 만든다는 설명.
+hierarchical-risk-parity | portfolio | any | Hierarchical risk parity | 2016 | Lopez de Prado | Building diversified portfolios that outperform out of sample | 계층적 군집으로 자산을 묶어 역분산 배분한다.
+hierarchical-clustering-allocation | portfolio | any | Hierarchical clustering allocation | 2017 | Raffinot | Hierarchical clustering-based asset allocation | 계층 군집으로 자산을 묶고 군집 사이와 군집 안에서 자본을 고르게 나눈다.
+volatility-managed | portfolio | multi | Volatility-managed portfolios | 2017 | Moreira; Muir | Volatility-managed portfolios | 지난달 변동성이 높으면 팩터 비중을 줄인다.
+volatility-managed-critique | portfolio | multi | Volatility management out-of-sample | 2020 | Cederburg; O'Doherty; Wang; Yan | On the performance of volatility-managed portfolios | 변동성 관리 포트폴리오가 실시간으로는 우위가 약하다는 반론.
+volatility-targeting | portfolio | multi | Volatility targeting | 2018 | Harvey; Hoyle; Korgaonkar; Rattray; Sargaison; Van Hemert | The impact of volatility targeting | 목표 변동성에 맞춰 레버리지를 조절했을 때의 효과.
+kelly-criterion | portfolio | any | Kelly criterion | 1956 | Kelly | A new interpretation of information rate | 장기 성장률을 최대로 하는 베팅 비율.
+kelly-favorable-games | portfolio | any | Kelly betting in favorable games | 1969 | Thorp | Optimal gambling systems for favorable games | 유리한 게임에서 성장률 최대 베팅을 적용한다.
+merton-continuous-time | portfolio | any | Continuous-time portfolio choice | 1969 | Merton | Lifetime portfolio selection under uncertainty: The continuous-time case | 연속시간에서 소비와 위험자산 비중의 최적해.
+transaction-cost-no-trade | portfolio | any | No-trade region with transaction costs | 1990 | Davis; Norman | Portfolio selection with transaction costs | 비례 거래비용 아래에서 거래하지 않는 구간이 생긴다.
+dynamic-trading-costs | portfolio | any | Dynamic trading with costs | 2013 | Garleanu; Pedersen | Dynamic trading with predictable returns and transaction costs | 거래비용이 있을 때 목표 포트폴리오로 부분 이동하는 최적 규칙.
+parametric-portfolio-policy | portfolio | equity | Parametric portfolio policies | 2009 | Brandt; Santa-Clara; Valkanov | Parametric portfolio policies: Exploiting characteristics in the cross-section of equity returns | 비중을 종목 특성의 함수로 두고 효용을 직접 최적화한다.
+cvar-optimization | portfolio | any | CVaR optimization | 2000 | Rockafellar; Uryasev | Optimization of conditional value-at-risk | 꼬리 손실 기댓값을 선형계획으로 최소화한다.
+drawdown-optimization | portfolio | any | Drawdown-constrained optimization | 2005 | Chekhlov; Uryasev; Zabarankin | Drawdown measure in portfolio optimization | 낙폭 위험 측도를 제약으로 둔 최적화.
+robust-optimization | portfolio | any | Robust portfolio optimization | 2003 | Goldfarb; Iyengar | Robust portfolio selection problems | 입력 추정치의 불확실성 집합에 대해 최악의 경우를 최적화한다.
+regime-switching-allocation | portfolio | multi | Regime-switching asset allocation | 2002 | Ang; Bekaert | International asset allocation with regime shifts | 국면에 따라 상관과 변동성이 달라짐을 반영해 배분한다.
+cppi | portfolio | any | Constant proportion portfolio insurance | 1987 | Black; Jones | Simplifying portfolio insurance | 바닥 가치 위의 여유분에 배수를 곱해 위험자산 비중을 정한다.
+cppi-theory | portfolio | any | CPPI theory | 1992 | Black; Perold | Theory of constant proportion portfolio insurance | 고정 비례 보험 전략의 성질을 분석한다.
+option-replication-insurance | portfolio | any | Option-replicating portfolio insurance | 1981 | Rubinstein; Leland | Replicating options with positions in stock and cash | 주식과 현금의 동적 조절로 풋 옵션을 복제한다.
+dynamic-allocation-strategies | portfolio | any | Dynamic allocation strategies compared | 1988 | Perold; Sharpe | Dynamic strategies for asset allocation | 매수 후 보유·고정 비중·보험 전략의 손익 구조를 비교한다.
+universal-portfolio | portfolio | any | Universal portfolios | 1991 | Cover | Universal portfolios | 사후 최적 고정 비중 포트폴리오를 점근적으로 따라가는 온라인 알고리즘.
+exponential-gradient | portfolio | any | Exponential gradient portfolio | 1998 | Helmbold; Schapire; Singer; Warmuth | On-line portfolio selection using multiplicative updates | 곱셈 갱신으로 비중을 조정하는 온라인 알고리즘.
+olmar | portfolio | any | On-line moving average reversion | 2012 | registry | On-line portfolio selection with moving average reversion | 이동평균으로의 되돌림을 가정한 온라인 포트폴리오. | arxiv:1206.4626
+online-portfolio-survey | portfolio | any | Online portfolio selection survey | 2014 | Li; Hoi | Online portfolio selection: A survey | 온라인 포트폴리오 선택 알고리즘들을 분류한 조사.
+fundamental-law | portfolio | any | Fundamental law of active management | 1989 | Grinold | The fundamental law of active management | 정보비율을 예측력과 독립 베팅 수로 분해한다.
+treynor-black | portfolio | equity | Treynor-Black model | 1973 | Treynor; Black | How to use security analysis to improve portfolio selection | 시장 포트폴리오에 알파 종목을 정보비율에 따라 섞는다.
+sharpe-ratio | portfolio | any | Sharpe ratio | 1966 | Sharpe | Mutual fund performance | 위험 단위당 초과수익 지표.
+sortino-ratio | portfolio | any | Downside-risk performance measure | 1994 | Sortino; Price | Performance measurement in a downside risk framework | 하방 편차만 위험으로 보는 성과 지표.
+active-portfolio-management-book | portfolio | equity | Active portfolio management | 1999 | Grinold; Kahn | Active Portfolio Management | 알파 예측·위험 모형·거래비용을 묶은 정량 운용의 표준 교재. | nodoi:book
+parameter-uncertainty | portfolio | any | Portfolio choice with parameter uncertainty | 2007 | Kan; Zhou | Optimal portfolio choice with parameter uncertainty | 추정 오차를 고려하면 접점 포트폴리오에 최소분산 포트폴리오를 섞는 것이 낫다.
+markowitz-meets-talmud | portfolio | any | Combining optimized and naive portfolios | 2011 | Tu; Zhou | Markowitz meets Talmud: A combination of sophisticated and naive diversification strategies | 최적화 포트폴리오와 동일가중을 섞는 규칙.
+factor-covariance | portfolio | any | Factor-model covariance estimation | 2008 | Fan; Fan; Lv | High dimensional covariance matrix estimation using a factor model | 팩터 구조를 써서 고차원 공분산을 추정한다.
+poet | portfolio | any | POET covariance estimator | 2013 | Fan; Liao; Mincheva | Large covariance estimation by thresholding principal orthogonal complements | 주성분을 뺀 나머지에 임계값을 적용해 공분산을 추정한다.
+dynamic-covariance | portfolio | any | Large dynamic covariance matrices | 2019 | Engle; Ledoit; Wolf | Large dynamic covariance matrices | 동적 상관 모형에 비선형 축소를 결합한다.
+multi-period-convex | portfolio | any | Multi-period trading via convex optimization | 2017 | Boyd; Busseti; Diamond; Kahn; Koh; Nystrup; Speth | Multi-period trading via convex optimization | 거래비용과 보유비용을 넣은 다기간 최적화를 볼록 문제로 푼다.
+fixed-cost-optimization | portfolio | any | Optimization with fixed transaction costs | 2007 | Lobo; Fazel; Boyd | Portfolio optimization with linear and fixed transaction costs | 고정 거래비용이 있는 포트폴리오 문제의 완화 해법.
+risk-parity-factors | portfolio | any | Risk parity on risk factors | 2016 | Roncalli; Weisang | Risk parity portfolios with risk factors | 자산이 아니라 위험 요인 기준으로 위험을 균등 배분한다.
+regime-dynamic-strategies | portfolio | multi | Regime-based dynamic allocation | 2012 | Kritzman; Page; Turkington | Regime shifts: Implications for dynamic strategies | 숨은 마코프 모형으로 국면을 식별해 배분을 바꾼다.
+fractional-kelly | portfolio | any | Growth versus security (fractional Kelly) | 1992 | MacLean; Ziemba; Blazenko | Growth versus security in dynamic investment analysis | 성장률과 안전성 사이에서 켈리 비율의 일부만 거는 전략을 분석한다.
+drawdown-control | portfolio | any | Drawdown-constrained investment | 1993 | Grossman; Zhou | Optimal investment strategies for controlling drawdowns | 최대 낙폭 한도를 지키는 최적 투자 비중.
+rmt-review | portfolio | any | Random matrix theory in finance | 2009 | registry | Financial applications of random matrix theory: A short review | 상관 행렬 정제에 쓰는 무작위 행렬 이론을 정리한다. | arxiv:0910.1205
+transfer-coefficient | portfolio | any | Transfer coefficient | 2002 | Clarke; de Silva; Thorley | Portfolio constraints and the fundamental law of active management | 제약 아래에서 예측이 실제 비중으로 옮겨지는 정도(제약이 없으면 1)를 전송 계수로 넣어 기본 법칙을 확장한다.
+entropy-pooling | portfolio | any | Entropy pooling | 2008 | Meucci | Fully flexible views: Theory and practice | 임의의 분포와 비선형 견해를 상대 엔트로피 최소화로 결합한다. | nodoi:magazine
+hierarchical-equal-risk-contribution | portfolio | any | Hierarchical equal risk contribution | 2018 | Raffinot | The hierarchical equal risk contribution portfolio | 군집 트리를 따라 위험 기여가 같아지도록 배분한다. | nodoi:wp

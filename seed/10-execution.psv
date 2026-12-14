@@ -1,0 +1,48 @@
+# Order execution and market impact
+# id | category | asset | name | year | authors | title | summary (ko) [| ref]
+almgren-chriss | execution | any | Almgren-Chriss optimal execution | 2001 | Almgren; Chriss | Optimal execution of portfolio transactions | 시장 충격 비용과 가격 위험의 균형으로 주문 분할 궤적을 정한다.
+bertsimas-lo | execution | any | Dynamic-programming execution | 1998 | Bertsimas; Lo | Optimal control of execution costs | 동적 계획법으로 기대 집행 비용을 최소화한다.
+almgren-nonlinear-impact | execution | any | Execution with nonlinear impact | 2003 | Almgren | Optimal execution with nonlinear impact functions and trading-enhanced risk | 비선형 충격 함수 아래의 최적 집행.
+almgren-stochastic-liquidity | execution | any | Execution with stochastic liquidity | 2012 | Almgren | Optimal trading with stochastic liquidity and volatility | 유동성과 변동성이 변할 때 집행 속도를 조절한다.
+implementation-shortfall | execution | any | Implementation shortfall | 1988 | Perold | The implementation shortfall: Paper versus reality | 결정 시점 가격 대비 실제 체결 손실로 집행 비용을 정의한다.
+vwap-benchmark | execution | equity | VWAP as execution benchmark | 1988 | Berkowitz; Logue; Noser | The total cost of transactions on the NYSE | 거래량 가중 평균가를 집행 벤치마크로 쓴다.
+vwap-optimal-slice | execution | equity | Optimal VWAP slicing | 2002 | Konishi | Optimal slice of a VWAP trade | 거래량 분포를 따라 주문을 나누는 최적 분할.
+vwap-dynamic-volume | execution | equity | Dynamic-volume VWAP | 2008 | Bialkowski; Darolles; Le Fol | Improving VWAP strategies: A dynamic volume approach | 장중 거래량을 공통·고유 성분으로 예측해 분할을 개선한다.
+obizhaeva-wang | execution | any | Resilient order book execution | 2013 | Obizhaeva; Wang | Optimal trading strategy and supply/demand dynamics | 호가창이 회복되는 속도를 고려한 최적 집행.
+general-shape-execution | execution | any | Execution with general book shapes | 2010 | Alfonsi; Fruth; Schied | Optimal execution strategies in limit order books with general shape functions | 일반적인 호가창 모양에서의 최적 집행.
+kyle-lambda | execution | any | Kyle model of price impact | 1985 | Kyle | Continuous auctions and insider trading | 정보 거래자의 주문이 가격에 주는 선형 충격 모형.
+price-manipulation-arbitrage | execution | any | Price manipulation and quasi-arbitrage | 2004 | Huberman; Stanzl | Price manipulation and quasi-arbitrage | 가격 조작이 불가능하려면 영구 충격이 선형이어야 함을 보인다.
+no-dynamic-arbitrage | execution | any | No-dynamic-arbitrage impact condition | 2010 | Gatheral | No-dynamic-arbitrage and market impact | 가격 조작이 불가능하려면 충격의 감쇠가 만족해야 할 조건.
+propagator-model | execution | equity | Propagator model | 2004 | Bouchaud; Gefen; Potters; Wyart | Fluctuations and response in financial markets: the subtle nature of 'random' price changes | 과거 거래의 충격이 시간에 따라 감쇠하는 전파 모형.
+impact-master-curve | execution | equity | Price impact master curve | 2003 | Lillo; Farmer; Mantegna | Master curve for price-impact function | 종목들의 충격 함수가 하나의 곡선으로 모임을 보인다.
+power-law-impact | execution | equity | Power-law theory of impact | 2003 | Gabaix; Gopikrishnan; Plerou; Stanley | A theory of power-law distributions in financial market fluctuations | 대형 거래자의 분포로 제곱근 충격과 두꺼운 꼬리를 설명한다.
+square-root-impact | execution | any | Square-root impact law | 2011 | Toth; Lemperiere; Deremble; de Lataillade; Kockelkoren; Bouchaud | Anomalous price impact and the critical nature of liquidity in financial markets | 시장 충격이 주문 크기의 제곱근에 비례함을 설명한다.
+metaorder-impact | execution | equity | Impact of large institutional orders | 2013 | Bershova; Rakhlin | The non-linear market impact of large trades: evidence from buy-side order flow | 기관의 대형 주문 자료로 충격의 비선형성과 되돌림을 잰다.
+direct-impact-estimation | execution | equity | Direct estimation of market impact | 2005 | Almgren; Thum; Hauptmann; Li | Direct estimation of equity market impact | 대형 주문 자료로 일시 충격과 영구 충격을 직접 추정한다. | nodoi:magazine
+execution-cost-risk | execution | equity | Execution cost and risk | 2012 | Engle; Ferstenberg; Russell | Measuring and modeling execution cost and risk | 집행 비용의 평균과 분산을 함께 모형화한다. | doi:10.3905/jpm.2012.38.2.014
+effective-cost-daily | execution | equity | Effective cost from daily data | 2009 | Hasbrouck | Trading costs and returns for U.S. equities: Estimating effective costs from daily data | 일간 자료만으로 실효 거래비용을 추정한다.
+momentum-capacity | execution | equity | Capacity of momentum after impact | 2004 | Korajczyk; Sadka | Are momentum profits robust to trading costs? | 가격 충격을 넣었을 때 모멘텀 전략의 수용 규모를 잰다.
+rl-execution | execution | equity | Reinforcement-learning execution | 2006 | Nevmyvaka; Feng; Kearns | Reinforcement learning for optimized trade execution | 호가창 상태를 보고 주문을 내는 강화학습 집행.
+deep-q-execution | execution | equity | Deep Q-learning execution | 2021 | Ning; Lin; Jaimungal | Double deep Q-learning for optimal execution | 심층 강화학습으로 청산 일정을 학습한다.
+limit-order-liquidation | execution | any | Liquidation with limit orders | 2012 | Gueant; Lehalle; Fernandez-Tapia | Optimal portfolio liquidation with limit orders | 지정가 주문만으로 포지션을 청산하는 최적 호가.
+order-placement | execution | any | Optimal order placement | 2017 | Cont; Kukanov | Optimal order placement in limit order markets | 지정가·시장가와 거래소 간 주문 배분을 최적화한다.
+order-flow-execution | execution | any | Order-flow-aware execution | 2016 | Cartea; Jaimungal | Incorporating order-flow into optimal execution | 주문 흐름 신호를 반영해 집행 속도를 조절한다.
+dark-pool-allocation | execution | equity | Dark pool allocation | 2011 | Laruelle; Lehalle; Pages | Optimal split of orders across liquidity pools: A stochastic algorithm approach | 여러 다크풀에 주문을 나누는 확률적 학습 알고리즘.
+dark-pool-exploration | execution | equity | Censored exploration for dark pools | 2010 | Ganchev; Nevmyvaka; Kearns; Vaughan | Censored exploration and the dark pool problem | 체결량이 가려진 상황에서 다크풀 배분을 학습한다.
+smart-order-routing | execution | equity | Smart order routing | 2008 | Foucault; Menkveld | Competition for order flow and smart order routing systems | 여러 거래소의 호가를 합쳐 주문을 나누는 라우팅의 효과.
+predatory-trading | execution | any | Predatory trading | 2005 | Brunnermeier; Pedersen | Predatory trading | 청산이 필요한 거래자를 앞질러 파는 약탈적 거래 모형.
+algo-hft-book | execution | any | Algorithmic and high-frequency trading textbook | 2015 | Cartea; Jaimungal; Penalva | Algorithmic and High-Frequency Trading | 집행·시장조성·통계적 차익을 확률 제어 문제로 푸는 교재. | nodoi:book
+vwap-stochastic-control | execution | equity | VWAP as stochastic control | 2015 | Frei; Westray | Optimal execution of a VWAP order: A stochastic control approach | 거래량 가중 평균가 추종을 확률 제어 문제로 푼다.
+vwap-guaranteed | execution | equity | Guaranteed VWAP pricing | 2014 | Gueant; Royer | VWAP execution and guaranteed VWAP | 평균가 보장 계약의 가격과 집행 전략을 구한다.
+vwap-closed-form | execution | equity | Closed-form VWAP targeting | 2016 | Cartea; Jaimungal | A closed-form execution strategy to target volume weighted average price | 거래량 가중 평균가를 겨냥하는 집행 속도의 닫힌 해.
+transient-impact-execution | execution | any | Execution with nonlinear transient impact | 2017 | Curato; Gatheral; Lillo | Optimal execution with non-linear transient market impact | 비선형이고 감쇠하는 충격 아래의 최적 집행을 수치로 구한다.
+one-sided-book-execution | execution | any | Execution in a one-sided order book | 2011 | Predoiu; Shaikhet; Shreve | Optimal execution in a general one-sided limit-order book | 일반적인 호가 밀도와 회복 속도에서의 최적 집행.
+liquidation-risk-aversion | execution | any | Liquidation under risk aversion | 2009 | Schied; Schoneborn | Risk aversion and the dynamics of optimal liquidation strategies in illiquid markets | 위험 회피 유형에 따라 청산 속도가 어떻게 달라지는지 보인다.
+almgren-chriss-gbm | execution | any | Almgren-Chriss under geometric Brownian motion | 2011 | Gatheral; Schied | Optimal trade execution under geometric Brownian motion in the Almgren and Chriss framework | 가격이 기하 브라운 운동일 때의 최적 집행 해.
+rl-almgren-chriss | execution | equity | Reinforcement learning on top of Almgren-Chriss | 2014 | Hendricks; Wilcox | A reinforcement learning extension to the Almgren-Chriss framework for optimal trade execution | 기준 궤적을 시장 상태에 따라 강화학습으로 조정한다.
+ppo-execution | execution | equity | End-to-end PPO execution | 2020 | Lin; Beling | An end-to-end optimal trade execution framework based on proximal policy optimization | 호가창 원자료에서 바로 집행 정책을 학습한다.
+logarithmic-impact | execution | equity | Logarithmic impact of metaorders | 2015 | Zarinelli; Treccani; Farmer; Lillo | Beyond the square root: Evidence for logarithmic dependence of market impact on size and participation rate | 대형 주문의 충격이 크기에 대해 로그 꼴에 가깝다고 본다.
+hidden-order-impact | execution | equity | Impact profile of hidden orders | 2009 | Moro; Vicente; Moyano; Gerig; Farmer; Vaglica; Lillo; Mantegna | Market impact and trading profile of hidden orders in stock markets | 쪼개 낸 대형 주문의 충격이 집행 중 커졌다가 끝난 뒤 되돌려짐을 보인다.
+linear-to-sqrt-impact | execution | equity | Crossover from linear to square-root impact | 2019 | Bucci; Benzaquen; Lillo; Bouchaud | Crossover from linear to square-root market impact | 작은 주문에서는 충격이 선형이고 커지면 제곱근으로 바뀜을 보인다.
+latent-order-book | execution | any | Latent order book model | 2015 | Donier; Bonart; Mastromatteo; Bouchaud | A fully consistent, minimal model for non-linear market impact | 숨은 유동성의 확산으로 제곱근 충격을 유도한다.
+microstructure-invariance | execution | equity | Market microstructure invariance | 2016 | Kyle; Obizhaeva | Market microstructure invariance: Empirical hypotheses | 거래 활동을 표준화하면 충격과 비용이 종목 간에 같아진다는 가설.

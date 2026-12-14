@@ -1,0 +1,77 @@
+# Market making, microstructure and high-frequency trading
+# id | category | asset | name | year | authors | title | summary (ko) [| ref]
+avellaneda-stoikov | microstructure | any | Avellaneda-Stoikov market making | 2008 | Avellaneda; Stoikov | High-frequency trading in a limit order book | 재고와 위험 회피에 따라 호가 중심과 폭을 정하는 시장조성 모형.
+glft-market-making | microstructure | any | Market making with inventory limits | 2013 | Gueant; Lehalle; Fernandez-Tapia | Dealing with the inventory risk: a solution to the market making problem | 재고 한도가 있는 시장조성 문제의 닫힌 근사해.
+ho-stoll | microstructure | any | Ho-Stoll dealer model | 1981 | Ho; Stoll | Optimal dealer pricing under transactions and return uncertainty | 딜러가 재고 위험에 따라 호가를 옮기는 고전 모형.
+dealer-inventory | microstructure | any | Dealer inventory model | 1980 | Amihud; Mendelson | Dealership market: Market-making with inventory | 재고 수준에 따라 매수·매도 호가를 정하는 딜러 모형. | doi:10.1016/0304-405x(80)90020-3
+glosten-milgrom | microstructure | any | Glosten-Milgrom adverse selection | 1985 | Glosten; Milgrom | Bid, ask and transaction prices in a specialist market with heterogeneously informed traders | 정보 거래자 때문에 스프레드가 생기는 역선택 모형.
+electronic-limit-book | microstructure | any | Equilibrium in an electronic limit order book | 1994 | Glosten | Is the electronic open limit order book inevitable? | 전자 호가창이 경쟁에서 살아남는 조건을 분석한다.
+limit-order-market-dynamics | microstructure | any | Price dynamics in limit order markets | 1998 | Parlour | Price dynamics in limit order markets | 대기열 위치가 주문 선택에 주는 영향을 모형화한다.
+liquidity-market-equilibrium | microstructure | any | Limit order book as a market for liquidity | 2005 | Foucault; Kadan; Kandel | Limit order book as a market for liquidity | 인내심이 다른 거래자들의 지정가·시장가 선택 균형.
+paris-bourse-order-flow | microstructure | equity | Empirical limit order book dynamics | 1995 | Biais; Hillion; Spatt | An empirical analysis of the limit order book and the order flow in the Paris Bourse | 호가창 상태에 따라 주문 유형이 달라짐을 실증한다.
+intraday-patterns-theory | microstructure | equity | Intraday volume and volatility patterns | 1988 | Admati; Pfleiderer | A theory of intraday patterns: Volume and price variability | 유동성 거래자가 몰리면서 장중 거래량이 집중되는 이유.
+roll-spread | microstructure | any | Roll implied spread | 1984 | Roll | A simple implicit measure of the effective bid-ask spread in an efficient market | 가격 변화의 자기공분산으로 스프레드를 추정한다.
+high-low-spread | microstructure | equity | High-low spread estimator | 2012 | Corwin; Schultz | A simple way to estimate bid-ask spreads from daily high and low prices | 일간 고가·저가로 스프레드를 추정한다.
+close-high-low-spread | microstructure | equity | Close-high-low spread estimator | 2017 | Abdi; Ranaldo | A simple estimation of bid-ask spreads from daily close, high, and low prices | 종가·고가·저가로 스프레드를 추정한다.
+trade-classification | microstructure | equity | Lee-Ready trade classification | 1991 | Lee; Ready | Inferring trade direction from intraday data | 체결가와 호가 중간값을 비교해 매수·매도 주도를 가린다.
+bulk-volume-classification | microstructure | any | Bulk volume classification | 2016 | Easley; Lopez de Prado; O'Hara | Discerning information from trade data | 가격 변화로 구간 거래량을 매수·매도분으로 나눈다.
+trade-information-content | microstructure | equity | Information content of trades | 1991 | Hasbrouck | Measuring the information content of stock trades | 거래가 가격에 남기는 영구 충격을 벡터 자기회귀로 잰다.
+information-share | microstructure | equity | Hasbrouck information share | 1995 | Hasbrouck | One security, many markets: Determining the contributions to price discovery | 여러 시장 중 어디서 가격이 먼저 정해지는지 분해한다.
+pin | microstructure | equity | Probability of informed trading | 1996 | Easley; Kiefer; O'Hara; Paperman | Liquidity, information, and infrequently traded stocks | 매수·매도 주문 도착률로 정보 거래 확률을 추정한다.
+vpin | microstructure | futures | VPIN flow toxicity | 2012 | Easley; Lopez de Prado; O'Hara | Flow toxicity and liquidity in a high-frequency world | 거래량 기준 구간의 매수·매도 불균형으로 주문 흐름의 독성을 잰다. 급락을 미리 알렸다는 주장에는 반론이 있다.
+order-imbalance-returns | microstructure | equity | Daily order imbalance | 2004 | Chordia; Subrahmanyam | Order imbalance and individual stock returns: Theory and evidence | 일간 주문 불균형이 다음 날 수익률을 예측한다.
+order-flow-imbalance | microstructure | equity | Order flow imbalance | 2014 | Cont; Kukanov; Stoikov | The price impact of order book events | 최우선 호가의 주문 흐름 불균형이 단기 가격 변화를 설명한다.
+micro-price | microstructure | any | Micro-price | 2018 | Stoikov | The micro-price: A high-frequency estimator of future prices | 호가 잔량 불균형으로 조정한 공정가 추정치.
+order-book-signals | microstructure | any | Order book imbalance signals | 2018 | Cartea; Donnelly; Jaimungal | Enhancing trading strategies with order book signals | 호가 잔량 불균형 신호를 집행과 시장조성에 넣는다.
+deep-order-flow | microstructure | equity | Deep order flow imbalance | 2023 | Kolm; Turiel; Westray | Deep order flow imbalance: Extracting alpha at multiple horizons from the limit order book | 주문 흐름을 입력으로 여러 시계의 수익률을 신경망으로 예측한다.
+queue-reactive | microstructure | equity | Queue-reactive model | 2015 | Huang; Lehalle; Rosenbaum | Simulating and analyzing order book data: The queue-reactive model | 대기열 상태에 따라 주문 도착률이 바뀌는 호가창 모형.
+stochastic-order-book | microstructure | equity | Stochastic order book model | 2010 | Cont; Stoikov; Talreja | A stochastic model for order book dynamics | 대기열 과정으로 호가창을 모형화해 단기 확률을 계산한다.
+limit-order-book-survey | microstructure | any | Limit order book survey | 2013 | Gould; Porter; Williams; McDonald; Fenn; Howison | Limit order books | 호가창 모형과 실증 사실을 정리한 조사.
+frequent-batch-auctions | microstructure | equity | HFT arms race and batch auctions | 2015 | Budish; Cramton; Shim | The high-frequency trading arms race: Frequent batch auctions as a market design response | 속도 경쟁형 차익이 연속 거래 설계의 산물임을 보인다.
+latency-arbitrage-size | microstructure | equity | Latency arbitrage measurement | 2022 | Aquilina; Budish; O'Neill | Quantifying the high-frequency trading "arms race" | 거래소 메시지 자료로 지연 차익 경쟁의 규모를 잰다.
+hft-price-discovery | microstructure | equity | HFT and price discovery | 2014 | Brogaard; Hendershott; Riordan | High-frequency trading and price discovery | 고빈도 거래자의 주문이 가격 발견에 기여하는 방향을 본다.
+hft-new-market-makers | microstructure | equity | HFT as market maker | 2013 | Menkveld | High frequency trading and the new market makers | 한 고빈도 시장조성자의 손익과 재고 관리를 분석한다.
+hft-diversity | microstructure | equity | Diversity of high-frequency traders | 2013 | Hagstromer; Norden | The diversity of high-frequency traders | 고빈도 거래자를 시장조성형과 기회형으로 나눈다.
+hft-risk-return | microstructure | equity | Risk and return in HFT | 2019 | Baron; Brogaard; Hagstromer; Kirilenko | Risk and return in high-frequency trading | 고빈도 거래사의 수익이 속도 우위에 집중됨을 보인다.
+algo-trading-liquidity | microstructure | equity | Algorithmic trading and liquidity | 2011 | Hendershott; Jones; Menkveld | Does algorithmic trading improve liquidity? | 알고리즘 거래 확대가 스프레드를 줄였음을 보인다.
+flash-crash | microstructure | futures | Flash crash analysis | 2017 | Kirilenko; Kyle; Samadi; Tuzun | The Flash Crash: High-frequency trading in an electronic market | 2010년 급락 당일 고빈도 거래자의 행동을 계좌 단위로 분석한다.
+hf-microstructure-overview | microstructure | any | High-frequency market microstructure | 2015 | O'Hara | High frequency market microstructure | 고빈도 환경에서 미시구조 연구가 달라지는 지점을 정리한다. | doi:10.1016/j.jfineco.2015.01.003
+hft-self-exciting-quotes | microstructure | any | HFT with self-exciting order flow | 2014 | Cartea; Jaimungal; Ricci | Buy low, sell high: A high frequency trading perspective | 주문 도착의 자기 흥분을 반영한 고빈도 호가 전략.
+hft-risk-metrics | microstructure | any | Risk metrics for HFT strategies | 2015 | Cartea; Jaimungal | Risk metrics and fine tuning of high-frequency trading strategies | 고빈도 시장조성 전략의 위험 지표와 조정.
+market-making-alpha | microstructure | any | Market making with alpha signals | 2020 | Cartea; Wang | Market making with alpha signals | 단기 예측 신호를 시장조성 호가에 반영한다.
+option-market-making | microstructure | options | Option market making | 2009 | Stoikov; Saglam | Option market making under inventory risk | 옵션 시장조성에서 델타·감마 재고 위험을 관리한다.
+deeplob | microstructure | equity | DeepLOB | 2019 | Zhang; Zohren; Roberts | DeepLOB: Deep convolutional neural networks for limit order books | 호가창 스냅샷으로 단기 가격 방향을 예측하는 신경망.
+universal-price-formation | microstructure | equity | Universal price formation model | 2019 | Sirignano; Cont | Universal features of price formation in financial markets: perspectives from deep learning | 여러 종목에 공통인 가격 형성 관계를 신경망으로 학습한다.
+lob-benchmark-dataset | microstructure | equity | Limit order book benchmark dataset | 2018 | Ntakaris; Magris; Kanniainen; Gabbouj; Iosifidis | Benchmark dataset for mid-price forecasting of limit order book data with machine learning methods | 호가창 예측 모형 비교용 공개 데이터셋.
+rl-market-making | microstructure | any | Market making via reinforcement learning | 2018 | registry | Market making via reinforcement learning | 강화학습으로 호가와 재고를 관리하는 시장조성 에이전트. | arxiv:1804.04216
+rl-market-making-review | microstructure | any | Reinforcement learning for market making review | 2021 | Gasperov; Begusic; Posedel Simovic; Kostanjcar | Reinforcement learning approaches to optimal market making | 시장조성에 쓰인 강화학습 연구를 정리한 조사.
+triangular-arbitrage | microstructure | fx | Triangular arbitrage | 2002 | Aiba; Hatano; Takayasu; Marumo; Shimizu | Triangular arbitrage as an interaction among foreign exchange rates | 세 통화 환율 사이의 불일치 기회가 얼마나 자주, 오래 생기는지 잰다.
+toxic-arbitrage | microstructure | fx | Toxic arbitrage | 2017 | Foucault; Kozhan; Tham | Toxic arbitrage | 차익거래자가 유동성 공급자에게 주는 역선택 비용.
+trades-quotes-prices-book | microstructure | any | Trades, quotes and prices | 2018 | Bouchaud; Bonart; Donier; Gould | Trades, Quotes and Prices: Financial Markets Under the Microscope | 주문 흐름·충격·호가창 동학을 실증 중심으로 정리한 책. | nodoi:book
+trading-exchanges-book | microstructure | any | Trading and exchanges | 2003 | Harris | Trading and Exchanges: Market Microstructure for Practitioners | 시장 참여자와 주문 유형, 유동성의 구조를 설명한 책. | nodoi:book
+spread-components | microstructure | equity | Spread decomposition | 1997 | Huang; Stoll | The components of the bid-ask spread: A general approach | 스프레드를 주문 처리·재고·역선택 비용으로 나눈다.
+mrr-model | microstructure | equity | MRR structural model | 1997 | Madhavan; Richardson; Roomans | Why do security prices change? A transaction-level analysis of NYSE stocks | 체결 단위 가격 변화를 정보와 마찰 성분으로 나눈다.
+dealer-services | microstructure | any | Supply of dealer services | 1978 | Stoll | The supply of dealer services in securities markets | 딜러가 재고 위험을 지는 대가로 스프레드가 정해진다.
+garman-microstructure | microstructure | any | Stochastic order arrival dealer model | 1976 | Garman | Market microstructure | 주문이 확률적으로 도착할 때 딜러의 호가와 파산 위험을 분석한다.
+copeland-galai | microstructure | any | Spread as an option | 1983 | Copeland; Galai | Information effects on the bid-ask spread | 정보 거래자에게 무료 옵션을 주는 대가로 스프레드를 해석한다.
+easley-ohara-trade-size | microstructure | any | Trade size and information | 1987 | Easley; O'Hara | Price, trade size, and information in securities markets | 거래 크기가 정보의 신호가 되어 가격에 반영된다.
+back-continuous-kyle | microstructure | any | Continuous-time Kyle model | 1992 | Back | Insider trading in continuous time | 내부자 거래 모형을 연속시간으로 확장한다.
+low-latency-trading | microstructure | equity | Low-latency trading | 2013 | Hasbrouck; Saar | Low-latency trading | 밀리초 단위 전략 활동이 늘면 시장 품질이 개선됨을 보인다.
+fx-algo-trading | microstructure | fx | Algorithmic trading in FX | 2014 | Chaboud; Chiquoine; Hjalmarsson; Vega | Rise of the machines: Algorithmic trading in the foreign exchange market | 외환 알고리즘 거래가 삼각 차익 기회를 줄였음을 보인다.
+hft-nasdaq | microstructure | equity | HFT profitability on NASDAQ | 2013 | Carrion | Very fast money: High-frequency trading on the NASDAQ | 고빈도 거래자의 유동성 공급과 수요 시점을 분석한다.
+hft-quoting-efficiency | microstructure | equity | High-frequency quoting and price efficiency | 2015 | Conrad; Wahal; Xiang | High-frequency quoting, trading, and the efficiency of prices | 호가 갱신이 잦을수록 가격이 임의보행에 가깝다.
+hft-institutional-orders | microstructure | equity | HFT around institutional orders | 2019 | van Kervel; Menkveld | High-frequency trading around large institutional orders | 고빈도 거래자가 기관 주문 초기에 반대편에 섰다가 나중에 같은 방향으로 돈다.
+hft-large-trades | microstructure | equity | HFT liquidity for large trades | 2019 | Korajczyk; Murphy | High-frequency market making to large institutional trades | 대형 기관 주문에 대해서는 고빈도 유동성 공급이 줄어든다.
+hft-anticipation | microstructure | equity | Order anticipation by HFT | 2021 | Hirschey | Do high-frequency traders anticipate buying and selling pressure? | 고빈도 거래자의 순매수가 다른 투자자의 뒤이은 주문을 예측한다.
+fast-slow-traders | microstructure | any | Fast and slow traders | 2014 | Hoffmann | A dynamic limit order market with fast and slow traders | 속도 차이가 있는 지정가 시장의 균형을 분석한다.
+equilibrium-fast-trading | microstructure | any | Equilibrium fast trading | 2015 | Biais; Foucault; Moinas | Equilibrium fast trading | 속도 투자가 사회적으로 과잉이 될 수 있음을 보인다.
+exchange-latency | microstructure | any | Exchange latency and liquidity | 2017 | Menkveld; Zoican | Need for speed? Exchange latency and liquidity | 거래소가 빨라지면 스프레드가 오히려 넓어질 수 있다.
+microwave-connectivity | microstructure | equity | Microwave latency advantage | 2020 | Shkilko; Sokolov | Every cloud has a silver lining: Fast trading, microwave connectivity, and trading costs | 악천후로 초고속 통신이 끊기면 역선택과 거래비용이 줄어든다.
+hft-market-performance | microstructure | any | HFT and market performance | 2020 | Baldauf; Mollner | High-frequency trading and market performance | 속도 향상이 스프레드와 정보 수집 유인에 주는 영향을 모형으로 분석한다.
+queue-rationing | microstructure | equity | Tick size and queue rationing | 2018 | Yao; Ye | Why trading speed matters: A tale of queue rationing under price controls | 호가 단위 제약이 속도 경쟁을 만든다는 것을 보인다.
+optimal-market-making | microstructure | any | Optimal market making | 2017 | Gueant | Optimal market making | 시장조성 문제의 일반 해와 다자산 확장.
+market-making-directional | microstructure | any | Market making with directional bets | 2012 | registry | High-frequency market-making with inventory constraints and directional bets | 재고 제약 아래 가격 추세 예측을 더한 시장조성. | arxiv:1206.4810
+abides | microstructure | any | ABIDES market simulator | 2019 | registry | ABIDES: Towards high-fidelity market simulation for AI research | 에이전트 기반 호가창 시장 시뮬레이터. | arxiv:1904.12066
+lob-svm | microstructure | equity | SVM for order book dynamics | 2015 | Kercheval; Zhang | Modelling high-frequency limit order book dynamics with support vector machines | 호가창 특성으로 단기 가격 움직임을 분류한다.
+deep-lob-sirignano | microstructure | equity | Deep learning for limit order books | 2019 | Sirignano | Deep learning for limit order books | 호가창의 공간 구조를 쓴 신경망으로 가격 분포를 예측한다.
+vpin-critique | microstructure | futures | Critique of VPIN | 2014 | Andersen; Bondarenko | VPIN and the flash crash | 독성 지표가 급락을 미리 알리지 못했고 거래량·변동성과 기계적으로 연동됨을 보인다.

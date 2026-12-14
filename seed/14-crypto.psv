@@ -1,0 +1,29 @@
+# Cryptocurrency and DeFi
+# id | category | asset | name | year | authors | title | summary (ko) [| ref]
+crypto-three-factors | crypto | crypto | Cryptocurrency three-factor model | 2022 | Liu; Tsyvinski; Wu | Common risk factors in cryptocurrency | 시장·규모·모멘텀 세 팩터로 암호화폐 수익을 설명한다.
+crypto-momentum-attention | crypto | crypto | Crypto momentum and attention | 2021 | Liu; Tsyvinski | Risks and returns of cryptocurrency | 암호화폐의 시계열 모멘텀과 관심도 지표의 예측력.
+crypto-exchange-arbitrage | crypto | crypto | Cross-exchange crypto arbitrage | 2020 | Makarov; Schoar | Trading and arbitrage in cryptocurrency markets | 거래소·국가 간 가격 괴리와 자본 통제의 관계.
+crypto-settlement-latency | crypto | crypto | Settlement latency and arbitrage limits | 2024 | Hautsch; Scheuch; Voigt | Building trust takes time: limits to arbitrage for blockchain-based assets | 블록 확정 지연이 거래소 간 차익의 한계를 만든다.
+stablecoin-arbitrage | crypto | crypto | Stablecoin peg arbitrage | 2023 | Lyons; Viswanath-Natraj | What keeps stablecoins stable? | 발행·상환 차익거래가 스테이블코인 가격을 고정시키는 과정.
+perpetual-futures | crypto | crypto | Perpetual futures funding arbitrage | 2022 | registry | Fundamentals of perpetual futures | 무기한 선물의 무차익 가격과 펀딩비 차익. | arxiv:2212.06888
+uniswap-analysis | crypto | crypto | Constant-product market analysis | 2019 | registry | An analysis of Uniswap markets | 상수 곱 시장조성자의 가격 추종과 차익 성질. | arxiv:1911.03380
+constant-function-market-makers | crypto | crypto | Constant function market makers | 2020 | registry | Improved price oracles: Constant function market makers | 상수 함수 자동 시장조성자의 일반 이론. | arxiv:2003.10001
+loss-versus-rebalancing | crypto | crypto | Loss-versus-rebalancing | 2022 | registry | Automated market making and loss-versus-rebalancing | 유동성 공급자가 차익거래자에게 잃는 비용을 정량화한다. | arxiv:2208.06046
+amm-optimal-liquidity | crypto | crypto | Optimal AMM liquidity provision | 2024 | Cartea; Drissi; Monga | Decentralized finance and automated market making: Predictable loss and optimal liquidity provision | 집중 유동성 공급의 예측 가능한 손실과 최적 구간.
+uniswap-vs-cex | crypto | crypto | DEX versus centralized exchange | 2025 | Lehar; Parlour | Decentralized exchange: The Uniswap automated market maker | 자동 시장조성자와 호가창 거래소의 유동성을 비교한다.
+concentrated-liquidity | crypto | crypto | Concentrated liquidity AMM | 2021 | Adams; Zinsmeister; Salem; Keefer; Robinson | Uniswap v3 Core | 가격 구간을 지정해 유동성을 공급하는 시장조성 설계. | nodoi:report
+flash-boys-2 | crypto | crypto | Transaction-ordering value extraction | 2019 | registry | Flash Boys 2.0: Frontrunning, transaction reordering, and consensus instability in decentralized exchanges | 거래 순서 경쟁으로 뽑아내는 가치를 측정한다. | arxiv:1904.05234
+dex-sandwich | crypto | crypto | Sandwich attacks on DEXs | 2020 | registry | High-frequency trading on decentralized on-chain exchanges | 탈중앙 거래소에서 대기 중인 거래를 앞뒤로 감싸는 공격의 수익성. | arxiv:2009.14021
+blockchain-extractable-value | crypto | crypto | Blockchain extractable value measurement | 2021 | registry | Quantifying blockchain extractable value: How dark is the forest? | 샌드위치·청산·차익으로 추출된 가치의 규모를 잰다. | arxiv:2101.05511
+dex-cyclic-arbitrage | crypto | crypto | Cyclic arbitrage in DEXs | 2021 | registry | Cyclic arbitrage in decentralized exchanges | 탈중앙 거래소의 순환 차익 기회를 실측한다. | arxiv:2105.02784
+flash-loans | crypto | crypto | Flash loan strategies | 2020 | registry | Attacking the DeFi ecosystem with flash loans for fun and profit | 무담보 즉시 대출을 이용한 차익·공격 사례를 분석한다. | arxiv:2003.03810
+crypto-cross-section | crypto | crypto | Cross-section of cryptocurrency returns | 2022 | Borri; Shakhnov | The cross-section of cryptocurrency returns | 거래소와 통화쌍 단위 포트폴리오에서 위험 요인을 뽑는다.
+crypto-three-factor-alt | crypto | crypto | Three-factor model for cryptocurrencies | 2020 | Shen; Urquhart; Wang | A three-factor pricing model for cryptocurrencies | 시장·규모·반전 팩터로 암호화폐 수익을 설명한다.
+crypto-data-quality | crypto | crypto | Cryptocurrency data quality | 2020 | Alexander; Dakos | A critical investigation of cryptocurrency data and analysis | 가격 자료원에 따라 연구 결과가 달라짐을 보인다.
+crypto-pairs-trading | crypto | crypto | Pairs trading in cryptocurrency | 2020 | Fil; Kristoufek | Pairs trading in cryptocurrency markets | 암호화폐에서 거리 방식 페어 트레이딩을 여러 주기로 검증한다.
+amm-conceptual-flaws | crypto | crypto | Sandwich risk in constant-product pricing | 2023 | Park | The conceptual flaws of decentralized automated market making | 상수 곱 가격 규칙이 앞지르기 수익 기회를 만든다는 것을 보인다.
+defi-overview | crypto | crypto | Decentralized finance overview | 2021 | Schar | Decentralized finance: On blockchain- and smart contract-based financial markets | 탈중앙 금융의 구성 층과 위험을 정리한다.
+amm-fees-arbitrage | crypto | crypto | AMM arbitrage profits with fees | 2023 | registry | Automated market making and arbitrage profits in the presence of fees | 수수료가 있을 때 차익거래자가 가져가는 수익을 계산한다. | arxiv:2305.14604
+uniswap-v3-impermanent-loss | crypto | crypto | Impermanent loss in Uniswap v3 | 2021 | registry | Impermanent loss in Uniswap v3 | 집중 유동성 공급자의 수수료 수익과 손실을 실측한다. | arxiv:2111.09192
+defi-liquidations | crypto | crypto | DeFi liquidations | 2021 | registry | An empirical study of DeFi liquidations: Incentives, risks, and instabilities | 대출 프로토콜의 청산 규모와 청산자 수익을 실측한다. | arxiv:2106.06389
+dex-frontrunning | crypto | crypto | Front-running measurement on Ethereum | 2021 | registry | Frontrunner Jones and the Raiders of the Dark Forest: An empirical study of frontrunning on the Ethereum blockchain | 앞지르기 유형별 발생 건수와 수익을 실측한다. | arxiv:2102.03347

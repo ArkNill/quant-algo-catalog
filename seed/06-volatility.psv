@@ -1,0 +1,47 @@
+# Volatility and option strategies
+# id | category | asset | name | year | authors | title | summary (ko) [| ref]
+variance-risk-premium | volatility | options | Variance risk premium | 2009 | Carr; Wu | Variance risk premiums | 내재 분산과 실현 분산의 차이를 분산 스왑 매도로 수취한다.
+price-of-variance-risk | volatility | options | Term structure of variance risk | 2017 | Dew-Becker; Giglio; Le; Rodriguez | The price of variance risk | 분산 위험 프리미엄이 초단기 구간에 몰려 있음을 보인다.
+delta-hedged-gains | volatility | options | Delta-hedged option returns | 2003 | Bakshi; Kapadia | Delta-hedged gains and the negative market volatility risk premium | 델타 헤지한 옵션 매수의 평균 손실로 변동성 프리미엄을 잰다.
+expected-option-returns | volatility | options | Expected option returns | 2001 | Coval; Shumway | Expected option returns | 지수 스트래들 매수의 큰 평균 손실을 보인다.
+put-overpricing | volatility | options | Index put overpricing | 2014 | Bondarenko | Why are put options so expensive? | 지수 풋 매도의 높은 수익이 표준 모형으로 설명되지 않음을 보인다.
+insurance-vs-lottery | volatility | multi | Selling insurance and lottery tickets | 2012 | Ilmanen | Do financial markets reward buying or selling insurance and lottery tickets? | 보험과 복권을 파는 쪽이 장기적으로 보상받는다고 정리한다.
+buy-write | volatility | options | Buy-write (covered call) index | 2002 | Whaley | Return and risk of CBOE Buy Write Monthly Index | 지수를 보유하고 매달 콜을 파는 커버드콜 지수의 성과.
+covered-call-decomposition | volatility | options | Covered call decomposition | 2015 | Israelov; Nielsen | Covered calls uncovered | 커버드콜 수익을 주식 노출·변동성 매도·타이밍으로 분해한다.
+correlation-risk-premium | volatility | options | Dispersion trade (correlation risk premium) | 2009 | Driessen; Maenhout; Vilkov | The price of correlation risk: Evidence from equity options | 지수 옵션을 팔고 개별주 옵션을 사는 분산 거래의 수익원.
+demand-based-option-pricing | volatility | options | Demand-based option pricing | 2009 | Garleanu; Pedersen; Poteshman | Demand-based option pricing | 최종 수요자의 옵션 수요가 가격을 밀어 올림을 모형화한다.
+net-buying-pressure | volatility | options | Net buying pressure and the smile | 2004 | Bollen; Whaley | Does net buying pressure affect the shape of implied volatility functions? | 옵션 순매수 압력이 내재 변동성 곡선의 모양을 바꾼다.
+vix-fear-gauge | volatility | options | VIX as fear gauge | 2000 | Whaley | The investor fear gauge | 변동성 지수의 구성과 해석.
+vix-futures-basis | volatility | futures | VIX futures basis trade | 2014 | Simon; Campasano | The VIX futures basis: Evidence and trading strategies | 변동성 선물이 현물보다 비쌀 때 팔고 지수 선물로 헤지한다.
+volatility-claims-returns | volatility | futures | Negative returns to volatility claims | 2017 | Eraker; Wu | Explaining the negative returns to volatility claims: An equilibrium approach | 변동성 선물·상장지수증권 매수의 지속적 손실을 균형 모형으로 설명한다.
+variance-swap-replication | volatility | options | Variance swap replication | 1999 | Demeterfi; Derman; Kamal; Zou | A guide to volatility and variance swaps | 옵션 포트폴리오로 분산 스왑을 복제하는 방법.
+model-free-implied-variance | volatility | options | Model-free implied variance | 2000 | Britten-Jones; Neuberger | Option prices, implied price processes, and stochastic volatility | 모형 없이 옵션 가격만으로 기대 분산을 구한다.
+model-free-iv-information | volatility | options | Information content of model-free implied volatility | 2005 | Jiang; Tian | The model-free implied volatility and its information content | 모형 없는 내재 변동성의 예측력을 검증한다.
+option-skew-signal | volatility | equity | Option skew signal | 2010 | Xing; Zhang; Zhao | What does the individual option volatility smirk tell us about future equity returns? | 옵션 스큐가 가파른 종목의 이후 수익률이 낮다.
+iv-rv-spread | volatility | options | Implied-realized volatility spread | 2009 | Goyal; Saretto | Cross-section of option returns and volatility | 내재 변동성이 실현 변동성보다 크게 높은 종목의 옵션을 판다.
+option-returns-idio-vol | volatility | options | Option returns and idiosyncratic volatility | 2013 | Cao; Han | Cross section of option returns and idiosyncratic stock volatility | 고유 변동성이 높은 종목일수록 델타 헤지 옵션 수익이 낮다.
+put-call-parity-deviation | volatility | equity | Put-call parity deviation | 2010 | Cremers; Weinbaum | Deviations from put-call parity and stock return predictability | 콜과 풋의 내재 변동성 차이로 주가를 예측한다.
+volatility-spread-signal | volatility | equity | Volatility spreads | 2009 | Bali; Hovakimian | Volatility spreads and expected stock returns | 실현-내재, 콜-풋 내재 변동성 차이로 주가를 예측한다.
+iv-innovation-signal | volatility | equity | Implied volatility innovations | 2014 | An; Ang; Bali; Cakici | The joint cross section of stocks and options | 콜 내재 변동성이 오른 종목의 이후 수익률이 높다.
+option-stock-volume | volatility | equity | Option-to-stock volume ratio | 2012 | Johnson; So | The option to stock volume ratio and future returns | 주식 대비 옵션 거래량이 많은 종목의 이후 수익률이 낮다.
+vol-of-vol | volatility | equity | Volatility of volatility | 2018 | Baltussen; van Bekkum; van der Grient | Unknown unknowns: Uncertainty about risk and stock returns | 내재 변동성의 변동성이 큰 종목의 이후 수익률이 낮다.
+earnings-straddle | volatility | options | Pre-earnings straddle | 2018 | Gao; Xing; Zhang | Anticipating uncertainty: Straddles around earnings announcements | 이익 발표 며칠 전에 스트래들을 사서 발표 직전에 판다.
+option-momentum | volatility | options | Option momentum | 2023 | Heston; Jones; Khorram; Li; Mo | Option momentum | 지난 6~36개월의 옵션 수익률이 높았던 종목의 옵션을 산다.
+option-return-ml | volatility | options | Machine learning for option returns | 2023 | Bali; Beckmeyer; Moerke; Weigert | Option return predictability with machine learning and big data | 다수 특성과 기계학습으로 옵션 수익률을 예측한다.
+embedded-leverage | volatility | options | Embedded leverage | 2022 | Frazzini; Pedersen | Embedded leverage | 내재 레버리지가 큰 옵션과 레버리지 ETF의 위험 조정 수익률이 낮다.
+gamma-hedging-momentum | volatility | equity | Gamma hedging and intraday momentum | 2021 | Baltussen; Da; Lammers; Martens | Hedging demand and market intraday momentum | 옵션·레버리지 ETF의 헤지 수요가 장 막판 추세를 만든다.
+option-hedging-impact | volatility | equity | Option hedging impact on stock prices | 2021 | Ni; Pearson; Poteshman; White | Does option trading have a pervasive impact on underlying stock prices? | 옵션 시장조성자의 재헤지가 기초 주식의 변동성을 바꾼다.
+fx-volatility-premium | volatility | fx | FX volatility risk premium | 2016 | Della Corte; Ramadorai; Sarno | Volatility risk premia and exchange rate predictability | 변동성 보험이 싼 통화를 사고 비싼 통화를 판다.
+volatility-trading-book | volatility | options | Volatility trading handbook | 2013 | Sinclair | Volatility Trading | 변동성 측정·예측·포지션 관리 실무를 정리한 책. | nodoi:book
+index-option-returns | volatility | options | Understanding index option returns | 2009 | Broadie; Chernov; Johannes | Understanding index option returns | 지수 풋 수익률이 표준 모형과 얼마나 어긋나는지 다시 따진다.
+option-strategies-margin | volatility | options | Option selling with margin constraints | 2009 | Santa-Clara; Saretto | Option strategies: Good deals and margin calls | 증거금과 거래비용을 넣으면 옵션 매도 전략의 수익이 크게 준다.
+put-writing-hedge-funds | volatility | options | Put-writing replication of hedge funds | 2015 | Jurek; Stafford | The cost of capital for alternative investments | 지수 풋 매도로 헤지펀드 지수의 위험과 수익을 복제한다.
+tail-risk-premia | volatility | options | Tail risk premia | 2015 | Bollerslev; Todorov; Xu | Tail risk premia and return predictability | 분산 프리미엄 중 꼬리 점프 성분이 수익률 예측력을 갖는다.
+index-option-risk-premia | volatility | options | Risk premia embedded in index options | 2015 | Andersen; Fusari; Todorov | The risk premia embedded in index options | 옵션 곡면에서 뽑은 음의 점프 위험 인자가 주식 프리미엄을 예측한다.
+option-order-flow | volatility | options | Option order flow | 2016 | Muravyev | Order flow and expected option returns | 옵션 주문 불균형이 다음 날 옵션 수익률을 예측한다.
+option-illiquidity-premia | volatility | options | Option illiquidity premia | 2018 | Christoffersen; Goyenko; Jacobs; Karoui | Illiquidity premia in the equity options market | 비유동적인 옵션의 델타 헤지 수익이 높다.
+iv-term-structure | volatility | options | Implied volatility term structure slope | 2017 | Vasquez | Equity volatility term structures and the cross section of option returns | 내재 변동성 기간구조가 가파른 종목의 스트래들 수익이 높다.
+vix-term-structure | volatility | futures | VIX term structure and variance premia | 2017 | Johnson | Risk premia and the VIX term structure | 변동성 지수 기간구조의 기울기가 분산 자산의 수익을 예측한다.
+vix-premium | volatility | futures | VIX premium | 2019 | Cheng | The VIX premium | 변동성 선물에 내재된 프리미엄이 위험이 커질 때 오히려 줄어듦을 보인다.
+vix-decomposition | volatility | equity | VIX decomposition | 2014 | Bekaert; Hoerova | The VIX, the variance premium and stock market volatility | 변동성 지수의 제곱을 수익률의 조건부 분산과 분산 프리미엄으로 나누고, 분산 프리미엄은 주가 수익률을, 조건부 분산은 경기와 금융 불안을 예측함을 보인다.
+skew-laws | volatility | options | Risk-neutral skewness | 2003 | Bakshi; Kapadia; Madan | Stock return characteristics, skew laws, and the differential pricing of individual equity options | 옵션 가격에서 모형 없이 위험중립 왜도와 첨도를 계산한다.

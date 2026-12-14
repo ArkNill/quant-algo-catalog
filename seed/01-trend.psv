@@ -1,0 +1,38 @@
+# Trend following and momentum
+# id | category | asset | name | year | authors | title | summary (ko) [| ref]
+tsmom | trend | futures | Time-series momentum | 2012 | Moskowitz; Ooi; Pedersen | Time series momentum | 자산마다 자기 과거 12개월 수익률의 부호대로 사고팔고 변동성으로 크기를 맞춘다.
+xs-momentum | trend | equity | Cross-sectional momentum | 1993 | Jegadeesh; Titman | Returns to buying winners and selling losers: Implications for stock market efficiency | 최근 3~12개월 수익률 상위 종목을 사고 하위 종목을 판다.
+momentum-eval | trend | equity | Momentum out-of-sample evaluation | 2001 | Jegadeesh; Titman | Profitability of momentum strategies: An evaluation of alternative explanations | 원 논문 이후 기간에서도 모멘텀 수익이 이어지는지 검증한다.
+momentum-intl | trend | equity | International momentum | 1998 | Rouwenhorst | International momentum strategies | 유럽 12개국 주식에서 모멘텀을 확인한다.
+industry-momentum | trend | equity | Industry momentum | 1999 | Moskowitz; Grinblatt | Do industries explain momentum? | 종목이 아니라 업종 단위로 최근 수익률 상위를 사고 하위를 판다.
+high-52w | trend | equity | 52-week high momentum | 2004 | George; Hwang | The 52-week high and momentum investing | 현재가가 52주 최고가에 가까운 종목을 산다.
+residual-momentum | trend | equity | Residual momentum | 2011 | Blitz; Huij; Martens | Residual momentum | 팩터 노출을 걷어 낸 잔차 수익률로 모멘텀 순위를 매긴다.
+intermediate-momentum | trend | equity | Intermediate-horizon momentum | 2012 | Novy-Marx | Is momentum really momentum? | 7~12개월 전 수익률이 최근 수익률보다 예측력이 크다고 본다.
+frog-in-pan | trend | equity | Information discreteness momentum | 2014 | Da; Gurun; Warachka | Frog in the pan: Continuous information and momentum | 조금씩 꾸준히 오른 종목의 모멘텀이 더 강하게 이어진다.
+factor-momentum | trend | equity | Factor momentum | 2022 | Ehsani; Linnainmaa | Factor momentum and the momentum factor | 최근 수익이 좋았던 팩터를 사고 나빴던 팩터를 판다.
+factor-momentum-everywhere | trend | equity | Factor momentum everywhere | 2019 | Gupta; Kelly | Factor momentum everywhere | 수십 개 팩터에서 팩터 자체의 시계열 모멘텀을 확인한다.
+momentum-crashes | trend | equity | Momentum crash management | 2016 | Daniel; Moskowitz | Momentum crashes | 급락 뒤 반등 국면의 모멘텀 붕괴를 예측해 비중을 동적으로 줄인다.
+vol-scaled-momentum | trend | equity | Volatility-scaled momentum | 2015 | Barroso; Santa-Clara | Momentum has its moments | 모멘텀 포트폴리오를 자체 실현 변동성에 반비례해 조절한다.
+value-momentum-everywhere | trend | multi | Value and momentum everywhere | 2013 | Asness; Moskowitz; Pedersen | Value and momentum everywhere | 여러 시장과 자산군에서 가치와 모멘텀을 함께 쓴다.
+intl-size-value-momentum | trend | equity | International size, value and momentum | 2012 | Fama; French | Size, value, and momentum in international stock returns | 4개 지역에서 규모·가치·모멘텀 프리미엄을 비교한다.
+trend-century | trend | futures | Century of trend following | 2017 | Hurst; Ooi; Pedersen | A century of evidence on trend-following investing | 1880년부터의 자료로 추세추종 성과를 재구성한다.
+trend-lookback-straddle | trend | futures | Trend following as lookback straddles | 2001 | Fung; Hsieh | The risk in hedge fund strategies: Theory and evidence from trend followers | 추세추종 수익을 룩백 스트래들 포트폴리오로 복제해 설명한다.
+tsmom-vol-scaling | trend | futures | Time-series momentum and volatility scaling | 2016 | Kim; Tse; Wald | Time series momentum and volatility scaling | 시계열 모멘텀 수익의 상당 부분이 변동성 조절에서 나온다는 반론.
+tsmom-is-it-there | trend | futures | Time-series momentum significance test | 2020 | Huang; Li; Wang; Zhou | Time series momentum: Is it there? | 시계열 모멘텀의 통계적 유의성을 다시 검정한 반론.
+tsmom-ma-equivalence | trend | futures | Time-series momentum versus moving-average rules | 2017 | Marshall; Nguyen; Visaltanachoti | Time series momentum and moving average trading rules | 시계열 모멘텀과 이동평균 규칙이 얼마나 같은 신호인지 비교한다.
+taa-moving-average | trend | multi | Moving-average tactical allocation | 2007 | Faber | A quantitative approach to tactical asset allocation | 자산별 10개월 이동평균 위에 있을 때만 보유하고 아니면 현금으로 간다.
+intraday-momentum | trend | equity | Market intraday momentum | 2018 | Gao; Han; Li; Zhou | Market intraday momentum | 전날 종가부터 장 시작 뒤 30분까지의 수익률로 마지막 30분 방향을 예측한다.
+momentum-turning-points | trend | equity | Momentum turning points | 2023 | Goulding; Harvey; Mazzoleni | Momentum turning points | 느린 신호와 빠른 신호가 엇갈리는 전환 구간을 따로 다룬다.
+dual-momentum-book | trend | multi | Dual momentum | 2014 | Antonacci | Dual Momentum Investing | 자산 간 상대 모멘텀과 자기 과거 대비 절대 모멘텀을 함께 쓴다. | nodoi:book
+systematic-trading-book | trend | futures | Forecast-scaled systematic futures trading | 2015 | Carver | Systematic Trading | 여러 규칙의 예측값을 표준화해 합치고 변동성 목표로 포지션을 정하는 틀. | nodoi:book
+momentum-volume | trend | equity | Momentum and trading volume | 2000 | Lee; Swaminathan | Price momentum and trading volume | 과거 거래량이 모멘텀의 크기와 지속 기간을 예측한다.
+momentum-analyst-coverage | trend | equity | Momentum and slow information diffusion | 2000 | Hong; Lim; Stein | Bad news travels slowly: Size, analyst coverage, and the profitability of momentum strategies | 애널리스트가 적게 다루는 종목에서 모멘텀이 더 강하다.
+momentum-market-states | trend | equity | Market states and momentum | 2004 | Cooper; Gutierrez; Hameed | Market states and momentum | 시장이 오른 뒤에만 모멘텀 수익이 나고 내린 뒤에는 나지 않는다.
+momentum-risk-sources | trend | equity | Time-varying factor exposure of momentum | 2001 | Grundy; Martin | Understanding the nature of the risks and the source of the rewards to momentum investing | 모멘텀 포트폴리오의 팩터 노출이 형성 기간 수익에 따라 크게 바뀜을 보인다.
+momentum-consistency | trend | equity | Return consistency and tax-loss selling | 2004 | Grinblatt; Moskowitz | Predicting stock price movements from past returns: The role of consistency and tax-loss selling | 수익이 꾸준했던 승자 종목의 모멘텀이 더 강하다.
+momentum-facts | trend | equity | Momentum facts and fictions | 2014 | Asness; Frazzini; Israel; Moskowitz | Fact, fiction, and momentum investing | 모멘텀에 대한 흔한 오해 열 가지를 자료로 반박한다.
+trend-two-centuries | trend | futures | Two centuries of trend following | 2014 | registry | Two centuries of trend following | 1800년대부터의 자료로 추세추종의 초과수익을 확인한다. | arxiv:1404.3274
+trend-which | trend | futures | Momentum versus moving-average crossovers | 2016 | Levine; Pedersen | Which trend is your friend? | 시계열 모멘텀과 이동평균 교차가 같은 계열의 필터임을 보인다.
+trend-equity-commodity | trend | futures | Time-series momentum across equity and commodity markets | 2017 | Georgopoulou; Wang | The trend is your friend: Time-series momentum strategies across equity and commodity markets | 주식 지수와 원자재에서 시계열 모멘텀을 검증한다.
+cta-performance | trend | futures | CTA performance after fees | 2014 | Bhardwaj; Gorton; Rouwenhorst | Fooling some of the people all of the time: The inefficient performance and persistence of commodity trading advisors | 선물 운용 펀드의 보수 차감 뒤 성과가 단기 국채와 비슷했음을 보인다.
+momentum-underreaction-theory | trend | equity | Underreaction and overreaction model | 1999 | Hong; Stein | A unified theory of underreaction, momentum trading, and overreaction in asset markets | 정보가 천천히 퍼지고 추세 추종자가 뒤따르면 모멘텀과 장기 반전이 함께 생긴다는 모형.

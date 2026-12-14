@@ -1,0 +1,52 @@
+# Machine learning, deep learning and reinforcement learning
+# id | category | asset | name | year | authors | title | summary (ko) [| ref]
+ml-asset-pricing | ml | equity | Machine learning for return prediction | 2020 | Gu; Kelly; Xiu | Empirical asset pricing via machine learning | 수백 개 예측 변수로 여러 기계학습 모형의 수익률 예측력을 비교한다.
+autoencoder-asset-pricing | ml | equity | Conditional autoencoder | 2021 | Gu; Kelly; Xiu | Autoencoder asset pricing models | 종목 특성으로 팩터 노출을 만드는 조건부 오토인코더.
+ipca | ml | equity | Instrumented PCA | 2019 | Kelly; Pruitt; Su | Characteristics are covariances: A unified model of risk and return | 특성이 시변 팩터 노출을 결정하는 주성분 모형.
+deep-learning-asset-pricing | ml | equity | Deep learning pricing kernel | 2024 | Chen; Pelger; Zhu | Deep learning in asset pricing | 무차익 조건을 목적함수로 둔 신경망으로 가격결정 커널을 추정한다.
+virtue-of-complexity | ml | equity | Virtue of complexity | 2024 | Kelly; Malamud; Zhou | The virtue of complexity in return prediction | 모수가 표본보다 많은 모형이 수익률 예측에서 유리하다는 주장.
+complexity-factor-models | ml | equity | Complexity in factor pricing models | 2023 | Didisheim; Ke; Kelly; Malamud | Complexity in factor pricing models | 팩터 수가 매우 많은 모형이 표본 밖 성과가 좋다는 주장.
+complexity-critique | ml | equity | Critique of virtuous complexity | 2025 | Nagel | Seemingly virtuous complexity in return prediction | 복잡성의 이점으로 보인 결과가 다른 원인에서 나온다는 반론.
+benign-overfitting-critique | ml | equity | Benign overfitting in return prediction | 2026 | registry | (Mis)Understanding benign overfitting in equity return prediction | 주식 수익률 예측에서 이중 하강은 나타나지만, 정칙화 여부와 관계없이 단순 과거 평균을 이기지 못함을 보인다. | arxiv:2608.23761
+shrinking-cross-section | ml | equity | Shrinking the cross-section | 2020 | Kozak; Nagel; Santosh | Shrinking the cross-section | 수많은 특성 팩터를 베이지안 축소로 소수의 주성분에 모은다.
+taming-factor-zoo | ml | equity | Double-selection test of new factors | 2020 | Feng; Giglio; Xiu | Taming the factor zoo: A test of new factors | 이중 선택 라쏘로 새 팩터의 추가 설명력을 검정한다.
+nonparametric-characteristics | ml | equity | Nonparametric characteristic selection | 2020 | Freyberger; Neuhierl; Weber | Dissecting characteristics nonparametrically | 그룹 라쏘로 수익률에 독립 정보를 주는 특성만 고른다.
+sparse-signals | ml | equity | Sparse short-horizon signals | 2019 | Chinco; Clark-Joseph; Ye | Sparse signals in the cross-section of returns | 라쏘로 분 단위 수익률의 일시적 예측 변수를 찾는다.
+asset-pricing-trees | ml | equity | Asset-pricing trees | 2025 | Bryzgalova; Pelger; Zhu | Forest through the trees: Building cross-sections of stock returns | 결정 트리로 특성 조합 포트폴리오를 만들어 시험 자산으로 쓴다.
+panel-trees | ml | equity | Panel trees | 2025 | Cong; Feng; He; He | Growing the efficient frontier on panel trees | 패널 자료에서 효율적 투자선을 넓히도록 트리를 키운다.
+kan-factor-zoo | ml | equity | Kolmogorov-Arnold asset pricing model | 2026 | registry | The hidden structure of the factor zoo: When asset pricing meets Kolmogorov-Arnold | 콜모고로프-아널드 망으로 종목 특성을 합성 팩터 8개로 모으는 2층 자산가격 모형. | arxiv:2611.41373
+consensus-bottleneck | ml | equity | Consensus-bottleneck asset pricing | 2025 | registry | Interpretable deep learning for stock returns: A consensus-bottleneck asset pricing model | 애널리스트 컨센서스를 병목 층으로 둔 해석 가능한 심층 자산가격 모형. | arxiv:2512.16251
+bond-ml | ml | rates | Machine learning for bond risk premiums | 2021 | Bianchi; Buchner; Tamoni | Bond risk premiums with machine learning | 기계학습으로 국채 초과수익을 예측한다.
+china-ml | ml | equity | Machine learning in the Chinese stock market | 2022 | Leippold; Wang; Zhou | Machine learning in the Chinese stock market | 중국 주식에서 기계학습 예측력을 검증한다.
+ml-economic-restrictions | ml | equity | Machine learning under economic restrictions | 2023 | Avramov; Cheng; Metzker | Machine learning vs. economic restrictions: Evidence from stock return predictability | 거래하기 어려운 종목을 빼면 기계학습 수익이 크게 줄어듦을 보인다.
+ml-technical-rules | ml | equity | Machine-learned technical rules | 2023 | Brogaard; Zareei | Machine learning and the stock market | 기계학습으로 찾은 기술적 규칙의 표본 밖 수익성.
+image-price-trends | ml | equity | Chart images with CNNs | 2023 | Jiang; Kelly; Xiu | (Re-)Imag(in)ing price trends | 가격 차트 이미지를 합성곱 신경망에 넣어 수익률을 예측한다.
+deep-portfolios | ml | equity | Deep portfolios | 2017 | Heaton; Polson; Witte | Deep learning for finance: deep portfolios | 오토인코더로 지수를 복제하고 초과하는 포트폴리오를 만든다.
+deep-momentum-networks | ml | futures | Deep momentum networks | 2019 | Lim; Zohren; Roberts | Enhancing time-series momentum strategies using deep neural networks | 샤프 비율을 직접 최적화하는 신경망으로 추세 신호와 크기를 정한다.
+momentum-transformer | ml | futures | Momentum transformer | 2021 | registry | Trading with the momentum transformer: An intelligent and interpretable architecture | 주의 기제로 국면 변화를 반영하는 추세 전략. | arxiv:2112.08534
+temporal-fusion-transformer | ml | any | Temporal fusion transformer | 2021 | Lim; Arik; Loeff; Pfister | Temporal fusion transformers for interpretable multi-horizon time series forecasting | 해석 가능한 다중 시계 예측용 트랜스포머.
+deep-learning-portfolio-optimization | ml | multi | End-to-end deep portfolio optimization | 2020 | Zhang; Zohren; Roberts | Deep learning for portfolio optimization | 샤프 비율을 손실로 두고 비중을 직접 출력한다.
+deep-rl-trading | ml | futures | Deep reinforcement learning for trading | 2020 | Zhang; Zohren; Roberts | Deep reinforcement learning for trading | 선물 50개에서 심층 강화학습 매매를 추세추종과 비교한다.
+direct-reinforcement | ml | any | Direct reinforcement trading | 2001 | Moody; Saffell | Learning to trade via direct reinforcement | 가치 함수 없이 성과 지표를 직접 최적화하는 순환 강화학습.
+deep-direct-reinforcement | ml | futures | Deep direct reinforcement | 2017 | Deng; Bao; Kong; Ren; Dai | Deep direct reinforcement learning for financial signal representation and trading | 심층 표현 학습과 직접 강화학습을 결합한다.
+drl-portfolio-management | ml | crypto | Deep RL portfolio management | 2017 | registry | A deep reinforcement learning framework for the financial portfolio management problem | 심층 강화학습으로 포트폴리오 비중을 정한다. | arxiv:1706.10059
+finrl | ml | equity | FinRL | 2020 | registry | FinRL: A deep reinforcement learning library for automated stock trading in quantitative finance | 주식 매매용 심층 강화학습 라이브러리. | arxiv:2011.09607
+rl-finance-survey | ml | any | Reinforcement learning in finance survey | 2023 | Hambly; Xu; Yang | Recent advances in reinforcement learning in finance | 집행·포트폴리오·헤지·시장조성의 강화학습 연구를 정리한 조사.
+genetic-trading-rules | ml | equity | Genetic-algorithm trading rules | 1999 | Allen; Karjalainen | Using genetic algorithms to find technical trading rules | 유전 프로그래밍으로 매매 규칙을 탐색한다.
+genetic-programming-fx | ml | fx | Genetic-programming FX rules | 1997 | Neely; Weller; Dittmar | Is technical analysis in the foreign exchange market profitable? A genetic programming approach | 유전 프로그래밍으로 찾은 외환 매매 규칙의 표본 밖 수익.
+formulaic-alphas-101 | ml | equity | 101 formulaic alphas | 2016 | registry | 101 formulaic alphas | 실제 운용에 쓰였다는 수식형 알파 101개를 공개한다. | arxiv:1601.00991
+alphagen | ml | equity | RL-generated formulaic alphas | 2023 | registry | Generating synergistic formulaic alpha collections via reinforcement learning | 강화학습으로 서로 보완하는 수식형 알파 묶음을 만든다. | arxiv:2306.12964
+qlib-platform | ml | equity | Qlib platform | 2020 | registry | Qlib: An AI-oriented quantitative investment platform | 데이터·모형·백테스트를 묶은 기계학습 퀀트 플랫폼. | arxiv:2009.11189
+dl-forecasting-review | ml | any | Deep learning forecasting review | 2020 | Sezer; Gudelek; Ozbayoglu | Financial time series forecasting with deep learning: A systematic literature review: 2005-2019 | 금융 시계열 예측에 쓰인 심층학습 연구를 정리한 조사.
+financial-ml-survey | ml | any | Financial machine learning survey | 2023 | Kelly; Xiu | Financial machine learning | 금융 기계학습 연구를 정리한 조사.
+finding-alphas-book | ml | equity | Finding alphas | 2015 | Tulchinsky | Finding Alphas: A Quantitative Approach to Building Trading Strategies | 알파를 설계·검증·결합하는 실무 과정을 정리한 책. | nodoi:book
+ml-stock-selection | ml | equity | Machine learning for stock selection | 2019 | Rasekhschaffe; Jones | Machine learning for stock selection | 과최적화를 줄이는 예측 결합과 특성 공학을 실무 관점에서 제시한다.
+ai-asset-pricing | ml | equity | Transformer asset pricing | 2025 | Kelly; Kuznetsov; Malamud; Xu | Artificial intelligence asset pricing models | 종목 간 정보를 주의 기제로 공유하는 대형 가격결정 모형.
+hf-return-predictability | ml | equity | High-frequency return predictability | 2022 | Ait-Sahalia; Fan; Xue; Zhu | How and when are high-frequency stock returns predictable? | 기계학습으로 초단기 주식 수익률과 다음 거래·가격 사건까지의 시간(지속 시간)이 얼마나 예측되는지 재고, 자료가 밀리초 단위로 늦어질수록 예측력이 줄어듦을 보인다. | doi:10.1287/mnsc.2022.02435
+alphastock | ml | equity | AlphaStock | 2019 | Wang; Zhang; Tang; Wu; Xiong | AlphaStock: A buying-winners-and-selling-losers investment strategy using interpretable deep reinforcement attention networks | 주의 기제 강화학습으로 승자 매수·패자 매도 포트폴리오를 만든다.
+drl-ensemble-trading | ml | equity | Ensemble deep RL trading | 2020 | Yang; Liu; Zhong; Walid | Deep reinforcement learning for automated stock trading: An ensemble strategy | 세 가지 강화학습 에이전트를 구간별 성과로 골라 쓴다.
+drl-algorithmic-trading | ml | equity | Deep RL for algorithmic trading | 2021 | Theate; Ernst | An application of deep reinforcement learning to algorithmic trading | 심층 Q 학습으로 단일 종목 매매 정책을 학습한다.
+rl-quant-trading-survey | ml | any | RL for quantitative trading survey | 2023 | Sun; Wang; An | Reinforcement learning for quantitative trading | 퀀트 매매에 쓰인 강화학습 연구를 과제별로 정리한다.
+temporal-relational-ranking | ml | equity | Relational stock ranking | 2019 | Feng; He; Wang; Luo; Liu; Chua | Temporal relational ranking for stock prediction | 종목 간 관계 그래프를 넣어 수익률 순위를 예측한다.
+adversarial-drl-portfolio | ml | equity | Adversarial deep RL portfolio | 2018 | registry | Adversarial deep reinforcement learning in portfolio management | 세 가지 강화학습 알고리즘(DDPG·PPO·PG)을 중국 주식 시장 포트폴리오에 적용해 비교하고(PG가 가장 낫다), 적대적 학습을 더해 백테스트 수익률과 샤프 비율을 높인다. | arxiv:1808.09940
+deep-learning-asset-returns | ml | equity | Deep learning for asset returns | 2018 | registry | Deep learning for predicting asset returns | 심층 신경망으로 수익률 예측 인자를 학습한다. | arxiv:1804.09314
