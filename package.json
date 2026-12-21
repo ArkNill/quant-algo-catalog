@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Catalog of publicly documented quantitative trading algorithms, with verified citations and open implementations",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": ">=22.18"
   },

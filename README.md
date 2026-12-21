@@ -1,5 +1,7 @@
 # 퀀트 알고리즘 카탈로그
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 "전 세계 모든 퀀트 알고리즘을 수집한다"는 말이 성립하는지 따져 보고, 실제로 수집할 수 있는 범위를 모은 저장소입니다. 기준일은 2026년 12월 14일입니다.
 
 ## 결론
@@ -79,6 +81,5 @@ node scripts/check.ts              # 구조 점검
 
 ## 출처와 라이선스
 
-- 코드(`scripts/`, `package.json`)는 [MIT](LICENSE)입니다.
-- 편찬한 목록과 문서(`seed/`, `data/`, `docs/`, 이 README와 같은 Markdown 문서)는 [CC BY 4.0](LICENSE-DATA.md)입니다. 출처로 이 저장소를 밝히면 고쳐 쓰거나 상업적으로 써도 됩니다.
+- 코드(`scripts/`, `package.json`)와 편찬한 목록·문서(`seed/`, `data/`, `docs/`, 이 README 등 Markdown 문서) 모두 [MITNC-1.0](LICENSE) (MIT + No Claude · [LICENSE-DATA.md](LICENSE-DATA.md))입니다.
 - 서지와 arXiv 메타데이터(제목·저자·연도·학술지·고유 번호)는 Crossref와 DataCite가 제공한 사실 정보입니다. 저장소와 모듈 목록은 이름·위치·숫자만 실었습니다. 출처별 내역은 [NOTICE.md](NOTICE.md)에 있습니다.
